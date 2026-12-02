@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Travel costs · Ohio State Women's Soccer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="eyebrow">Ohio State Women's Soccer</div>
+    <h1>Travel Costs</h1>
+  </div>
+</header>
+
+<main class="wrap travel-page">
+  <a class="back" href="/">← Back to the optimizer</a>
+  <div id="status" class="status-line"></div>
+  <div id="message" class="message hidden"></div>
+
+  <form id="travelForm" onsubmit="return false" class="travel-form">
+    <section class="card">
+      <h2>Travel party</h2>
+      <label class="field">People who travel (players and staff)<input type="number" name="party" min="1" max="100" step="1"></label>
+    </section>
+
+    <section class="card">
+      <h2>Bus</h2>
+      <p class="muted small">Bus trip cost = fixed cost per trip + round-trip miles × cost per mile.</p>
+      <div class="field-grid">
+        <label class="field">Fixed cost per trip ($)<span class="hint">Down payment, deposit or booking fee</span><input type="number" name="bus_fixed" min="0" step="50"></label>
+        <label class="field">Bus model<span class="hint">Fills in a typical MPG for that model</span><select name="bus_model" id="busModel"></select></label>
+        <label class="field">Miles per gallon<span class="hint">Change it if you know your bus's real MPG</span><input type="number" name="mpg" min="2" max="20" step="0.1"></label>
+        <label class="field">Diesel price ($ per gallon)<span class="hint" id="fuelHint"></span><input type="number" name="fuel_price" min="1" max="15" step="0.01"></label>
+        <label class="field">Other cost per mile ($)<span class="hint">Driver, maintenance, tolls (optional)</span><input type="number" name="other_per_mile" min="0" max="20" step="0.05"></label>
+      </div>
+      <div class="calc" id="busCalc"></div>
+    </section>
+
+    <section class="card">
+      <h2>Flights</h2>
+      <p class="muted small">Flight trip cost = people who travel × flight cost per person. Trips of 400+ road miles each way fly.</p>
+      <label class="field">Average flight cost per person, per trip ($)<input type="number" name="airfare" min="0" max="5000" step="10"></label>
+      <div class="calc" id="flyCalc"></div>
+    </section>
+
+    <div class="actions">
+      <button type="button" class="run" id="saveBtn">Save and use these costs</button>
+      <button type="button" class="small" id="resetBtn">Go back to the estimates</button>
+    </div>
+  </form>
+</main>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const f = $("travelForm");
+const money = (x) => "$" + Math.round(x).toLocaleString("en-US");
+let S = null;
+
+function show(msg, warn) { const m = $("message"); m.textContent = msg; m.classList.remove("hidden"); m.classList.toggle("warn", !!warn); }
+
+function status(r) {
+  $("status").innerHTML = r.source === "staff"
+    ? `<b>Using your travel costs</b> (saved ${r.saved_at}). The optimizer uses these on every run.`
+    : `<b>Using estimates:</b> bus $${r.bus_per_mile.toFixed(2)} per mile, flights ${money(r.airfare)} per person, ${r.party} people. Enter your own below.`;
+}
+
+function calc() {
+  const v = (k) => parseFloat(f.elements[k].value);
+  const perMile = v("fuel_price") / v("mpg") + (v("other_per_mile") || 0);
+  $("busCalc").innerHTML = isFinite(perMile)
+    ? `Cost per mile: <b>$${perMile.toFixed(2)}</b> &nbsp;·&nbsp; example 500-mile round trip: <b>${money((v("bus_fixed") || 0) + 500 * perMile)}</b>`
+    : "Fill in MPG and diesel price to see the cost per mile.";
+  const fly = v("party") * v("airfare");
+  $("flyCalc").innerHTML = isFinite(fly) ? `One flight trip: <b>${money(fly)}</b>` : "";
+}
+
+async function load() {
+  S = await (await fetch("/api/travel-settings")).json();
+  const sel = $("busModel");
+  sel.innerHTML = Object.entries(S.bus_models).map(([m, mpg]) => `<option value="${m}">${m} (about ${mpg} MPG)</option>`).join("") +
+    `<option value="Other">Other / not sure</option>`;
+  const t = S.saved || {};
+  const e = S.estimates;
+  f.party.value = t.party ?? e.party;
+  f.bus_fixed.value = t.bus_fixed ?? 0;
+  sel.value = t.bus_model ?? Object.keys(S.bus_models)[0];
+  f.mpg.value = t.mpg ?? S.bus_models[sel.value];
+  f.fuel_price.value = t.fuel_price ?? e.fuel_price;
+  f.other_per_mile.value = t.other_per_mile ?? 0;
+  f.airfare.value = t.airfare ?? e.airfare;
+  $("fuelHint").textContent = `Default: U.S. average, $${e.fuel_price.toFixed(2)} (EIA, mid-Nov 2026)`;
+  status(S.rates); calc();
+}
+
+$("busModel").onchange = () => { const mpg = S.bus_models[$("busModel").value]; if (mpg) f.mpg.value = mpg; calc(); };
+f.addEventListener("input", calc);
+
+$("saveBtn").onclick = async () => {
+  const body = {};
+  for (const k of ["party", "bus_fixed", "bus_model", "mpg", "fuel_price", "other_per_mile", "airfare"]) body[k] = f.elements[k].value;
+  const r = await (await fetch("/api/travel-settings", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) })).json();
+  if (!r.ok) return show(r.error);
+  window.location.href = "/?travel=saved";
+};
+$("resetBtn").onclick = async () => {
+  const r = await (await fetch("/api/travel-settings", { method: "DELETE" })).json();
+  await load(); show("Back to the estimates. Run the optimizer again to update the schedule.", true);
+};
+load();
+</script>
+</body>
+</html>

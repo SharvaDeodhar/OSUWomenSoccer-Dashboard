@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Mac
+.DS_Store
+
+# Scraper cache and run logs (rebuilt when the scrapers run)
+scrapers/cache/
+scrapers/logs/
+
+# Gurobi license files and logs
+gurobi.lic
+*.log
+
+# Zipped copies of the project
+*.zip

@@ -1,0 +1,131 @@
+{
+ "model": "score ratings v2",
+ "weights": {
+  "rating_last": 0.8037357026596672,
+  "rating_2_ago": 0.3574433868320806,
+  "conf_rating_last": 0.34504987871202736,
+  "continuity_starts": 0.5447421439415676,
+  "continuity_goals": 0.6403269568976208,
+  "home_edge_h": 0.35517142346094505,
+  "tie_band_c": 0.6608547441115684
+ },
+ "drift_sd": 0.75,
+ "rank_sd": 6.0,
+ "ridge_penalty": 0.1,
+ "goal_cap": 3,
+ "scenarios": {
+  "Base": {
+   "osu_strength": 4.1615732037248385,
+   "G_conf": 13,
+   "rpi_conf_mean": 0.5839947526653901,
+   "conf_rpi_total": 7.591931784650072
+  },
+  "Typical": {
+   "osu_strength": 4.074044053358972,
+   "G_conf": 13,
+   "rpi_conf_mean": 0.5801858699751407,
+   "conf_rpi_total": 7.542416309676828
+  },
+  "Down": {
+   "osu_strength": 3.9063780058301845,
+   "G_conf": 13,
+   "rpi_conf_mean": 0.572699793767941,
+   "conf_rpi_total": 7.445097318983233
+  }
+ },
+ "default_slots": 6,
+ "template_season": 2026,
+ "selection_bands": [
+  {
+   "rank_from": 1,
+   "rank_to": 5,
+   "p_at_large": 1.0
+  },
+  {
+   "rank_from": 6,
+   "rank_to": 10,
+   "p_at_large": 1.0
+  },
+  {
+   "rank_from": 11,
+   "rank_to": 15,
+   "p_at_large": 1.0
+  },
+  {
+   "rank_from": 16,
+   "rank_to": 20,
+   "p_at_large": 1.0
+  },
+  {
+   "rank_from": 21,
+   "rank_to": 25,
+   "p_at_large": 0.941176470588235
+  },
+  {
+   "rank_from": 26,
+   "rank_to": 30,
+   "p_at_large": 0.947368421052632
+  },
+  {
+   "rank_from": 31,
+   "rank_to": 35,
+   "p_at_large": 0.842105263157895
+  },
+  {
+   "rank_from": 36,
+   "rank_to": 40,
+   "p_at_large": 0.714285714285714
+  },
+  {
+   "rank_from": 41,
+   "rank_to": 45,
+   "p_at_large": 0.666666666666667
+  },
+  {
+   "rank_from": 46,
+   "rank_to": 50,
+   "p_at_large": 0.388888888888889
+  },
+  {
+   "rank_from": 51,
+   "rank_to": 55,
+   "p_at_large": 0.363636363636364
+  },
+  {
+   "rank_from": 56,
+   "rank_to": 60,
+   "p_at_large": 0.0526315789473684
+  },
+  {
+   "rank_from": 61,
+   "rank_to": 65,
+   "p_at_large": 0.0476190476190476
+  },
+  {
+   "rank_from": 66,
+   "rank_to": 70,
+   "p_at_large": 0.0
+  },
+  {
+   "rank_from": 71,
+   "rank_to": 75,
+   "p_at_large": 0.0
+  },
+  {
+   "rank_from": 76,
+   "rank_to": 80,
+   "p_at_large": 0.0
+  }
+ ],
+ "test_2026_log_loss": {
+  "Base rates": 1.047,
+  "Earlier model: last season's RPI": 0.9318,
+  "New: last season's rating": 0.9185,
+  "New: + rating two seasons ago": 0.9139,
+  "New: + conference strength": 0.9112,
+  "New: + roster continuity (final)": 0.9039,
+  "XGBoost (same inputs, both teams)": 0.9232
+ },
+ "judge_on_top_n": 100,
+ "tracking_buffer_pred_rank": 175
+}

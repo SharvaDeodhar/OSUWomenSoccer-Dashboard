@@ -1,0 +1,15 @@
+numpy
+pandas
+scipy
+openpyxl
+matplotlib
+scikit-learn
+xgboost
+jupyter
+rapidfuzz
+requests
+beautifulsoup4
+lxml
+html5lib
+flask
+gurobipy

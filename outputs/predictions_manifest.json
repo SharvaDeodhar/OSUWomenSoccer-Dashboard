@@ -1,0 +1,27 @@
+{
+  "model": "prediction model v3 (score ratings + roster continuity, drift chosen on top 100)",
+  "created": "2026-11-30",
+  "season": 2027,
+  "notebook": "01_prediction_model.ipynb",
+  "files": {
+    "game_predictions.csv": "One row per scenario x opponent x location (Home/Away/Neutral): p_win/p_tie/p_loss, rpi_value, opponent's expected 2027 win %, OWP and rank, allowed under default rules, travel miles/hours/cost. THE optimizer input.",
+    "model_params.json": "Fitted weights, drift, OSU scenario strengths, Big Ten-only RPI totals per scenario (conf_rpi_total, G_conf), selection bands.",
+    "opponent_2027_projection.csv": "Every team's 2027 strength, expected win %, OWP, RPI and rank range (Big Ten-only OSU league).",
+    "rank_probabilities_2027.csv": "Every team's probability of each final rank inside its 80% range (team_id, rank, probability, p_this_or_better, p_this_or_worse).",
+    "rank_summary_2027.csv": "Per team: predicted rank, P(exactly that rank), most likely rank, P(within 2/5/10 spots).",
+    "osu_2027_prediction.csv": "OSU headline: RPI, rank, P(top 25/50), P(at-large) by scenario, Big Ten only vs 2026 slate repeated.",
+    "osu_rank_probabilities_2027.csv": "OSU's probability of each final rank (Base, 2026 slate repeated).",
+    "team_features_2027.csv": "Inputs behind each team's 2027 strength."
+  },
+  "workbook": "data/RPI_Model_Data_v2.xlsx (Model Settings, Opponent Odds, Travel, Commitments, Big Ten 2027)",
+  "rows": {
+    "game_predictions.csv": 2979,
+    "model_params.json": null,
+    "opponent_2027_projection.csv": 349,
+    "rank_probabilities_2027.csv": 51049,
+    "rank_summary_2027.csv": 349,
+    "osu_2027_prediction.csv": 6,
+    "osu_rank_probabilities_2027.csv": 74,
+    "team_features_2027.csv": 349
+  }
+}

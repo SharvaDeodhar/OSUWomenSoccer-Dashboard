@@ -1,0 +1,1290 @@
+{
+ "ok": true,
+ "inputs": {
+  "slots": 6,
+  "min_home": 4,
+  "min_away": 1,
+  "max_away": 2,
+  "min_top50": 1,
+  "min_top25": 0,
+  "max_top25": 2,
+  "max_200plus": null,
+  "max_per_conf": 2,
+  "max_budget": null,
+  "max_flights": 1,
+  "max_miles": null,
+  "max_hours": null,
+  "locked": [],
+  "excluded": [],
+  "owed_text": "",
+  "scenario": "Base"
+ },
+ "warnings": [],
+ "summary": {
+  "expected_rpi": 0.6166,
+  "simulated_rpi": 0.6186,
+  "rpi_range": [
+   0.572,
+   0.663
+  ],
+  "predicted_rank": 6,
+  "most_likely_rank": 3,
+  "p_within_5": 0.504,
+  "p_top10": 0.469,
+  "p_top25": 0.766,
+  "p_top50": 0.923,
+  "p_at_large": 0.884,
+  "p_top16_seed": 0.603,
+  "rank_probs": [
+   {
+    "rank": 2,
+    "p": 0.0563,
+    "p_or_better": 0.1077
+   },
+   {
+    "rank": 3,
+    "p": 0.0583,
+    "p_or_better": 0.166
+   },
+   {
+    "rank": 4,
+    "p": 0.056,
+    "p_or_better": 0.222
+   },
+   {
+    "rank": 5,
+    "p": 0.053,
+    "p_or_better": 0.275
+   },
+   {
+    "rank": 6,
+    "p": 0.0408,
+    "p_or_better": 0.3158
+   },
+   {
+    "rank": 7,
+    "p": 0.0447,
+    "p_or_better": 0.3605
+   },
+   {
+    "rank": 8,
+    "p": 0.0365,
+    "p_or_better": 0.397
+   },
+   {
+    "rank": 9,
+    "p": 0.0382,
+    "p_or_better": 0.4353
+   },
+   {
+    "rank": 10,
+    "p": 0.0333,
+    "p_or_better": 0.4685
+   },
+   {
+    "rank": 11,
+    "p": 0.0357,
+    "p_or_better": 0.5042
+   },
+   {
+    "rank": 12,
+    "p": 0.0335,
+    "p_or_better": 0.5377
+   },
+   {
+    "rank": 13,
+    "p": 0.0245,
+    "p_or_better": 0.5622
+   },
+   {
+    "rank": 14,
+    "p": 0.0243,
+    "p_or_better": 0.5865
+   },
+   {
+    "rank": 15,
+    "p": 0.0253,
+    "p_or_better": 0.6117
+   },
+   {
+    "rank": 16,
+    "p": 0.0177,
+    "p_or_better": 0.6295
+   },
+   {
+    "rank": 17,
+    "p": 0.019,
+    "p_or_better": 0.6485
+   },
+   {
+    "rank": 18,
+    "p": 0.02,
+    "p_or_better": 0.6685
+   },
+   {
+    "rank": 19,
+    "p": 0.0145,
+    "p_or_better": 0.683
+   },
+   {
+    "rank": 20,
+    "p": 0.015,
+    "p_or_better": 0.698
+   },
+   {
+    "rank": 21,
+    "p": 0.0165,
+    "p_or_better": 0.7145
+   },
+   {
+    "rank": 22,
+    "p": 0.0138,
+    "p_or_better": 0.7282
+   },
+   {
+    "rank": 23,
+    "p": 0.016,
+    "p_or_better": 0.7442
+   },
+   {
+    "rank": 24,
+    "p": 0.0115,
+    "p_or_better": 0.7557
+   },
+   {
+    "rank": 25,
+    "p": 0.01,
+    "p_or_better": 0.7657
+   },
+   {
+    "rank": 26,
+    "p": 0.0123,
+    "p_or_better": 0.778
+   },
+   {
+    "rank": 27,
+    "p": 0.012,
+    "p_or_better": 0.79
+   },
+   {
+    "rank": 28,
+    "p": 0.0105,
+    "p_or_better": 0.8005
+   },
+   {
+    "rank": 29,
+    "p": 0.009,
+    "p_or_better": 0.8095
+   },
+   {
+    "rank": 30,
+    "p": 0.0103,
+    "p_or_better": 0.8197
+   },
+   {
+    "rank": 31,
+    "p": 0.0083,
+    "p_or_better": 0.828
+   },
+   {
+    "rank": 32,
+    "p": 0.0053,
+    "p_or_better": 0.8332
+   },
+   {
+    "rank": 33,
+    "p": 0.007,
+    "p_or_better": 0.8402
+   },
+   {
+    "rank": 34,
+    "p": 0.0088,
+    "p_or_better": 0.849
+   },
+   {
+    "rank": 35,
+    "p": 0.0055,
+    "p_or_better": 0.8545
+   },
+   {
+    "rank": 36,
+    "p": 0.0075,
+    "p_or_better": 0.862
+   },
+   {
+    "rank": 37,
+    "p": 0.0073,
+    "p_or_better": 0.8692
+   },
+   {
+    "rank": 38,
+    "p": 0.005,
+    "p_or_better": 0.8742
+   },
+   {
+    "rank": 39,
+    "p": 0.006,
+    "p_or_better": 0.8802
+   },
+   {
+    "rank": 40,
+    "p": 0.005,
+    "p_or_better": 0.8852
+   },
+   {
+    "rank": 41,
+    "p": 0.003,
+    "p_or_better": 0.8882
+   },
+   {
+    "rank": 42,
+    "p": 0.0055,
+    "p_or_better": 0.8937
+   },
+   {
+    "rank": 43,
+    "p": 0.0037,
+    "p_or_better": 0.8975
+   },
+   {
+    "rank": 44,
+    "p": 0.004,
+    "p_or_better": 0.9015
+   }
+  ],
+  "rank_buckets": [
+   {
+    "label": "1\u20135",
+    "p": 0.275
+   },
+   {
+    "label": "6\u201310",
+    "p": 0.1935
+   },
+   {
+    "label": "11\u201316",
+    "p": 0.161
+   },
+   {
+    "label": "17\u201325",
+    "p": 0.1363
+   },
+   {
+    "label": "26\u201340",
+    "p": 0.1195
+   },
+   {
+    "label": "41\u201360",
+    "p": 0.0633
+   },
+   {
+    "label": "61+",
+    "p": 0.0515
+   }
+  ],
+  "rank_cumulative": [
+   {
+    "top": 5,
+    "p": 0.275
+   },
+   {
+    "top": 10,
+    "p": 0.4685
+   },
+   {
+    "top": 16,
+    "p": 0.6295
+   },
+   {
+    "top": 25,
+    "p": 0.7658
+   },
+   {
+    "top": 40,
+    "p": 0.8852
+   },
+   {
+    "top": 60,
+    "p": 0.9485
+   }
+  ],
+  "median_rank": 11,
+  "exp_wins": 5.28,
+  "exp_ties": 0.46,
+  "exp_losses": 0.26,
+  "travel": {
+   "cost": 13500,
+   "miles": 1174,
+   "hours": 7.2,
+   "trips": 1,
+   "flights": 1
+  },
+  "games_total": 19,
+  "big_ten_games": 13,
+  "rpi_hist": {
+   "lo": 0.5,
+   "hi": 0.7,
+   "step": 0.01,
+   "p": [
+    0.0025,
+    0.003,
+    0.003,
+    0.008,
+    0.019,
+    0.0253,
+    0.0297,
+    0.047,
+    0.065,
+    0.0887,
+    0.0895,
+    0.1113,
+    0.115,
+    0.1075,
+    0.092,
+    0.0752,
+    0.0545,
+    0.0357,
+    0.0208,
+    0.0073
+   ]
+  },
+  "p_above_cutoff": 0.992,
+  "big_ten": {
+   "games": 13,
+   "regular_season": 12,
+   "tournament": 1,
+   "exp_wins": 7.61,
+   "exp_ties": 2.77,
+   "exp_losses": 2.62,
+   "opponents": [
+    {
+     "team_id": "D127",
+     "name": "Michigan State",
+     "p_win_home": 0.528,
+     "p_win_away": 0.385
+    },
+    {
+     "team_id": "D235",
+     "name": "UCLA",
+     "p_win_home": 0.499,
+     "p_win_away": 0.358
+    },
+    {
+     "team_id": "D161",
+     "name": "Purdue",
+     "p_win_home": 0.573,
+     "p_win_away": 0.429
+    },
+    {
+     "team_id": "D154",
+     "name": "Penn State",
+     "p_win_home": 0.501,
+     "p_win_away": 0.36
+    },
+    {
+     "team_id": "D270",
+     "name": "Michigan",
+     "p_win_home": 0.595,
+     "p_win_away": 0.452
+    },
+    {
+     "team_id": "D320",
+     "name": "Washington",
+     "p_win_home": 0.575,
+     "p_win_away": 0.432
+    },
+    {
+     "team_id": "D323",
+     "name": "Wisconsin",
+     "p_win_home": 0.564,
+     "p_win_away": 0.421
+    },
+    {
+     "team_id": "D257",
+     "name": "Iowa",
+     "p_win_home": 0.558,
+     "p_win_away": 0.415
+    },
+    {
+     "team_id": "D256",
+     "name": "Illinois",
+     "p_win_home": 0.675,
+     "p_win_away": 0.538
+    },
+    {
+     "team_id": "D271",
+     "name": "Minnesota",
+     "p_win_home": 0.775,
+     "p_win_away": 0.656
+    },
+    {
+     "team_id": "D277",
+     "name": "Nebraska",
+     "p_win_home": 0.689,
+     "p_win_away": 0.554
+    },
+    {
+     "team_id": "D169",
+     "name": "Rutgers",
+     "p_win_home": 0.7,
+     "p_win_away": 0.566
+    },
+    {
+     "team_id": "D265",
+     "name": "Maryland",
+     "p_win_home": 0.811,
+     "p_win_away": 0.703
+    },
+    {
+     "team_id": "D307",
+     "name": "USC",
+     "p_win_home": 0.689,
+     "p_win_away": 0.553
+    },
+    {
+     "team_id": "D147",
+     "name": "Northwestern",
+     "p_win_home": 0.754,
+     "p_win_away": 0.629
+    },
+    {
+     "team_id": "D092",
+     "name": "Indiana",
+     "p_win_home": 0.873,
+     "p_win_away": 0.788
+    },
+    {
+     "team_id": "D294",
+     "name": "Oregon",
+     "p_win_home": 0.721,
+     "p_win_away": 0.59
+    }
+   ],
+   "p_win_tournament": 0.587,
+   "schedule_released": false
+  }
+ },
+ "games": [
+  {
+   "team_id": "D310",
+   "name": "University of Tennessee at Chattanooga",
+   "conference": "SoCon",
+   "location": "Home",
+   "pred_rank": 93,
+   "rank_2026": 161,
+   "opp_p_top25": null,
+   "p_win": 0.921,
+   "p_tie": 0.055,
+   "p_loss": 0.024,
+   "rpi_value": 0.6987,
+   "travel_mode": "Home",
+   "miles": 0,
+   "hours": 0.0,
+   "cost": 0,
+   "locked": false,
+   "owed": false
+  },
+  {
+   "team_id": "D285",
+   "name": "University of North Carolina Wilmington",
+   "conference": "CAA",
+   "location": "Away",
+   "pred_rank": 33,
+   "rank_2026": 45,
+   "opp_p_top25": null,
+   "p_win": 0.662,
+   "p_tie": 0.195,
+   "p_loss": 0.143,
+   "rpi_value": 0.6953,
+   "travel_mode": "Fly",
+   "miles": 1174,
+   "hours": 7.2,
+   "cost": 13500,
+   "locked": false,
+   "owed": false
+  },
+  {
+   "team_id": "D065",
+   "name": "Fairfield University",
+   "conference": "Metro",
+   "location": "Home",
+   "pred_rank": 68,
+   "rank_2026": 73,
+   "opp_p_top25": null,
+   "p_win": 0.893,
+   "p_tie": 0.073,
+   "p_loss": 0.034,
+   "rpi_value": 0.6884,
+   "travel_mode": "Home",
+   "miles": 0,
+   "hours": 0.0,
+   "cost": 0,
+   "locked": false,
+   "owed": false
+  },
+  {
+   "team_id": "D183",
+   "name": "Siena University",
+   "conference": "Metro",
+   "location": "Home",
+   "pred_rank": 102,
+   "rank_2026": 68,
+   "opp_p_top25": null,
+   "p_win": 0.931,
+   "p_tie": 0.048,
+   "p_loss": 0.021,
+   "rpi_value": 0.6831,
+   "travel_mode": "Home",
+   "miles": 0,
+   "hours": 0.0,
+   "cost": 0,
+   "locked": false,
+   "owed": false
+  },
+  {
+   "team_id": "D001",
+   "name": "Abilene Christian University",
+   "conference": "UAC",
+   "location": "Home",
+   "pred_rank": 131,
+   "rank_2026": 116,
+   "opp_p_top25": null,
+   "p_win": 0.946,
+   "p_tie": 0.038,
+   "p_loss": 0.016,
+   "rpi_value": 0.6794,
+   "travel_mode": "Home",
+   "miles": 0,
+   "hours": 0.0,
+   "cost": 0,
+   "locked": false,
+   "owed": false
+  },
+  {
+   "team_id": "D072",
+   "name": "Furman University",
+   "conference": "SoCon",
+   "location": "Home",
+   "pred_rank": 97,
+   "rank_2026": 80,
+   "opp_p_top25": null,
+   "p_win": 0.926,
+   "p_tie": 0.052,
+   "p_loss": 0.023,
+   "rpi_value": 0.6786,
+   "travel_mode": "Home",
+   "miles": 0,
+   "hours": 0.0,
+   "cost": 0,
+   "locked": false,
+   "owed": false
+  }
+ ],
+ "reference": {
+  "label": "2026 non-conference slate",
+  "summary": {
+   "expected_rpi": 0.5969,
+   "simulated_rpi": 0.6002,
+   "rpi_range": [
+    0.545,
+    0.6522
+   ],
+   "predicted_rank": 9,
+   "most_likely_rank": 4,
+   "p_within_5": 0.308,
+   "p_top10": 0.327,
+   "p_top25": 0.592,
+   "p_top50": 0.799,
+   "p_at_large": 0.749,
+   "p_top16_seed": 0.437,
+   "rank_probs": [
+    {
+     "rank": 3,
+     "p": 0.0395,
+     "p_or_better": 0.103
+    },
+    {
+     "rank": 4,
+     "p": 0.0413,
+     "p_or_better": 0.1443
+    },
+    {
+     "rank": 5,
+     "p": 0.036,
+     "p_or_better": 0.1803
+    },
+    {
+     "rank": 6,
+     "p": 0.0278,
+     "p_or_better": 0.208
+    },
+    {
+     "rank": 7,
+     "p": 0.0382,
+     "p_or_better": 0.2463
+    },
+    {
+     "rank": 8,
+     "p": 0.0302,
+     "p_or_better": 0.2765
+    },
+    {
+     "rank": 9,
+     "p": 0.0262,
+     "p_or_better": 0.3028
+    },
+    {
+     "rank": 10,
+     "p": 0.0243,
+     "p_or_better": 0.327
+    },
+    {
+     "rank": 11,
+     "p": 0.0215,
+     "p_or_better": 0.3485
+    },
+    {
+     "rank": 12,
+     "p": 0.0182,
+     "p_or_better": 0.3668
+    },
+    {
+     "rank": 13,
+     "p": 0.0232,
+     "p_or_better": 0.39
+    },
+    {
+     "rank": 14,
+     "p": 0.0208,
+     "p_or_better": 0.4108
+    },
+    {
+     "rank": 15,
+     "p": 0.0205,
+     "p_or_better": 0.4313
+    },
+    {
+     "rank": 16,
+     "p": 0.018,
+     "p_or_better": 0.4493
+    },
+    {
+     "rank": 17,
+     "p": 0.0215,
+     "p_or_better": 0.4708
+    },
+    {
+     "rank": 18,
+     "p": 0.0173,
+     "p_or_better": 0.488
+    },
+    {
+     "rank": 19,
+     "p": 0.0165,
+     "p_or_better": 0.5045
+    },
+    {
+     "rank": 20,
+     "p": 0.0163,
+     "p_or_better": 0.5208
+    },
+    {
+     "rank": 21,
+     "p": 0.0125,
+     "p_or_better": 0.5333
+    },
+    {
+     "rank": 22,
+     "p": 0.014,
+     "p_or_better": 0.5473
+    },
+    {
+     "rank": 23,
+     "p": 0.0175,
+     "p_or_better": 0.5647
+    },
+    {
+     "rank": 24,
+     "p": 0.0145,
+     "p_or_better": 0.5792
+    },
+    {
+     "rank": 25,
+     "p": 0.0125,
+     "p_or_better": 0.5917
+    },
+    {
+     "rank": 26,
+     "p": 0.0095,
+     "p_or_better": 0.6012
+    },
+    {
+     "rank": 27,
+     "p": 0.0132,
+     "p_or_better": 0.6145
+    },
+    {
+     "rank": 28,
+     "p": 0.011,
+     "p_or_better": 0.6255
+    },
+    {
+     "rank": 29,
+     "p": 0.0092,
+     "p_or_better": 0.6347
+    },
+    {
+     "rank": 30,
+     "p": 0.0118,
+     "p_or_better": 0.6465
+    },
+    {
+     "rank": 31,
+     "p": 0.0118,
+     "p_or_better": 0.6582
+    },
+    {
+     "rank": 32,
+     "p": 0.0115,
+     "p_or_better": 0.6697
+    },
+    {
+     "rank": 33,
+     "p": 0.007,
+     "p_or_better": 0.6767
+    },
+    {
+     "rank": 34,
+     "p": 0.0073,
+     "p_or_better": 0.684
+    },
+    {
+     "rank": 35,
+     "p": 0.011,
+     "p_or_better": 0.695
+    },
+    {
+     "rank": 36,
+     "p": 0.0065,
+     "p_or_better": 0.7015
+    },
+    {
+     "rank": 37,
+     "p": 0.0092,
+     "p_or_better": 0.7107
+    },
+    {
+     "rank": 38,
+     "p": 0.009,
+     "p_or_better": 0.7197
+    },
+    {
+     "rank": 39,
+     "p": 0.0067,
+     "p_or_better": 0.7265
+    },
+    {
+     "rank": 40,
+     "p": 0.0075,
+     "p_or_better": 0.734
+    },
+    {
+     "rank": 41,
+     "p": 0.009,
+     "p_or_better": 0.743
+    },
+    {
+     "rank": 42,
+     "p": 0.0047,
+     "p_or_better": 0.7477
+    },
+    {
+     "rank": 43,
+     "p": 0.0083,
+     "p_or_better": 0.756
+    },
+    {
+     "rank": 44,
+     "p": 0.0077,
+     "p_or_better": 0.7637
+    },
+    {
+     "rank": 45,
+     "p": 0.0053,
+     "p_or_better": 0.769
+    },
+    {
+     "rank": 46,
+     "p": 0.0067,
+     "p_or_better": 0.7757
+    },
+    {
+     "rank": 47,
+     "p": 0.0075,
+     "p_or_better": 0.7832
+    },
+    {
+     "rank": 48,
+     "p": 0.006,
+     "p_or_better": 0.7892
+    },
+    {
+     "rank": 49,
+     "p": 0.005,
+     "p_or_better": 0.7942
+    },
+    {
+     "rank": 50,
+     "p": 0.0053,
+     "p_or_better": 0.7995
+    },
+    {
+     "rank": 51,
+     "p": 0.004,
+     "p_or_better": 0.8035
+    },
+    {
+     "rank": 52,
+     "p": 0.0067,
+     "p_or_better": 0.8102
+    },
+    {
+     "rank": 53,
+     "p": 0.005,
+     "p_or_better": 0.8152
+    },
+    {
+     "rank": 54,
+     "p": 0.006,
+     "p_or_better": 0.8212
+    },
+    {
+     "rank": 55,
+     "p": 0.0047,
+     "p_or_better": 0.826
+    },
+    {
+     "rank": 56,
+     "p": 0.0032,
+     "p_or_better": 0.8292
+    },
+    {
+     "rank": 57,
+     "p": 0.0037,
+     "p_or_better": 0.833
+    },
+    {
+     "rank": 58,
+     "p": 0.0065,
+     "p_or_better": 0.8395
+    },
+    {
+     "rank": 59,
+     "p": 0.0032,
+     "p_or_better": 0.8427
+    },
+    {
+     "rank": 60,
+     "p": 0.0043,
+     "p_or_better": 0.847
+    },
+    {
+     "rank": 61,
+     "p": 0.0037,
+     "p_or_better": 0.8507
+    },
+    {
+     "rank": 62,
+     "p": 0.0043,
+     "p_or_better": 0.855
+    },
+    {
+     "rank": 63,
+     "p": 0.0022,
+     "p_or_better": 0.8572
+    },
+    {
+     "rank": 64,
+     "p": 0.0053,
+     "p_or_better": 0.8625
+    },
+    {
+     "rank": 65,
+     "p": 0.0032,
+     "p_or_better": 0.8657
+    },
+    {
+     "rank": 66,
+     "p": 0.0047,
+     "p_or_better": 0.8705
+    },
+    {
+     "rank": 67,
+     "p": 0.0043,
+     "p_or_better": 0.8747
+    },
+    {
+     "rank": 68,
+     "p": 0.004,
+     "p_or_better": 0.8787
+    },
+    {
+     "rank": 69,
+     "p": 0.003,
+     "p_or_better": 0.8817
+    },
+    {
+     "rank": 70,
+     "p": 0.0027,
+     "p_or_better": 0.8845
+    },
+    {
+     "rank": 71,
+     "p": 0.003,
+     "p_or_better": 0.8875
+    },
+    {
+     "rank": 72,
+     "p": 0.0025,
+     "p_or_better": 0.89
+    },
+    {
+     "rank": 73,
+     "p": 0.0035,
+     "p_or_better": 0.8935
+    },
+    {
+     "rank": 74,
+     "p": 0.0013,
+     "p_or_better": 0.8947
+    },
+    {
+     "rank": 75,
+     "p": 0.002,
+     "p_or_better": 0.8967
+    },
+    {
+     "rank": 76,
+     "p": 0.0035,
+     "p_or_better": 0.9002
+    }
+   ],
+   "rank_buckets": [
+    {
+     "label": "1\u20135",
+     "p": 0.1802
+    },
+    {
+     "label": "6\u201310",
+     "p": 0.1467
+    },
+    {
+     "label": "11\u201316",
+     "p": 0.1222
+    },
+    {
+     "label": "17\u201325",
+     "p": 0.1425
+    },
+    {
+     "label": "26\u201340",
+     "p": 0.1422
+    },
+    {
+     "label": "41\u201360",
+     "p": 0.113
+    },
+    {
+     "label": "61+",
+     "p": 0.153
+    }
+   ],
+   "rank_cumulative": [
+    {
+     "top": 5,
+     "p": 0.1802
+    },
+    {
+     "top": 10,
+     "p": 0.327
+    },
+    {
+     "top": 16,
+     "p": 0.4492
+    },
+    {
+     "top": 25,
+     "p": 0.5917
+    },
+    {
+     "top": 40,
+     "p": 0.734
+    },
+    {
+     "top": 60,
+     "p": 0.847
+    }
+   ],
+   "median_rank": 19,
+   "exp_wins": 3.02,
+   "exp_ties": 1.04,
+   "exp_losses": 0.94,
+   "travel": {
+    "cost": 13500,
+    "miles": 882,
+    "hours": 6.6,
+    "trips": 1,
+    "flights": 1
+   },
+   "games_total": 18,
+   "big_ten_games": 13,
+   "rpi_hist": {
+    "lo": 0.5,
+    "hi": 0.7,
+    "step": 0.01,
+    "p": [
+     0.0205,
+     0.0135,
+     0.0208,
+     0.0297,
+     0.0338,
+     0.0532,
+     0.0617,
+     0.0695,
+     0.0823,
+     0.0915,
+     0.096,
+     0.0862,
+     0.083,
+     0.0777,
+     0.069,
+     0.046,
+     0.0352,
+     0.0185,
+     0.0088,
+     0.003
+    ]
+   },
+   "p_above_cutoff": 0.95,
+   "big_ten": {
+    "games": 13,
+    "regular_season": 12,
+    "tournament": 1,
+    "exp_wins": 7.61,
+    "exp_ties": 2.77,
+    "exp_losses": 2.62,
+    "opponents": [
+     {
+      "team_id": "D127",
+      "name": "Michigan State",
+      "p_win_home": 0.528,
+      "p_win_away": 0.385
+     },
+     {
+      "team_id": "D235",
+      "name": "UCLA",
+      "p_win_home": 0.499,
+      "p_win_away": 0.358
+     },
+     {
+      "team_id": "D161",
+      "name": "Purdue",
+      "p_win_home": 0.573,
+      "p_win_away": 0.429
+     },
+     {
+      "team_id": "D154",
+      "name": "Penn State",
+      "p_win_home": 0.501,
+      "p_win_away": 0.36
+     },
+     {
+      "team_id": "D270",
+      "name": "Michigan",
+      "p_win_home": 0.595,
+      "p_win_away": 0.452
+     },
+     {
+      "team_id": "D320",
+      "name": "Washington",
+      "p_win_home": 0.575,
+      "p_win_away": 0.432
+     },
+     {
+      "team_id": "D323",
+      "name": "Wisconsin",
+      "p_win_home": 0.564,
+      "p_win_away": 0.421
+     },
+     {
+      "team_id": "D257",
+      "name": "Iowa",
+      "p_win_home": 0.558,
+      "p_win_away": 0.415
+     },
+     {
+      "team_id": "D256",
+      "name": "Illinois",
+      "p_win_home": 0.675,
+      "p_win_away": 0.538
+     },
+     {
+      "team_id": "D271",
+      "name": "Minnesota",
+      "p_win_home": 0.775,
+      "p_win_away": 0.656
+     },
+     {
+      "team_id": "D277",
+      "name": "Nebraska",
+      "p_win_home": 0.689,
+      "p_win_away": 0.554
+     },
+     {
+      "team_id": "D169",
+      "name": "Rutgers",
+      "p_win_home": 0.7,
+      "p_win_away": 0.566
+     },
+     {
+      "team_id": "D265",
+      "name": "Maryland",
+      "p_win_home": 0.811,
+      "p_win_away": 0.703
+     },
+     {
+      "team_id": "D307",
+      "name": "USC",
+      "p_win_home": 0.689,
+      "p_win_away": 0.553
+     },
+     {
+      "team_id": "D147",
+      "name": "Northwestern",
+      "p_win_home": 0.754,
+      "p_win_away": 0.629
+     },
+     {
+      "team_id": "D092",
+      "name": "Indiana",
+      "p_win_home": 0.873,
+      "p_win_away": 0.788
+     },
+     {
+      "team_id": "D294",
+      "name": "Oregon",
+      "p_win_home": 0.721,
+      "p_win_away": 0.59
+     }
+    ],
+    "p_win_tournament": 0.587,
+    "schedule_released": false
+   }
+  },
+  "games": [
+   {
+    "team_id": "D268",
+    "name": "University of Memphis",
+    "conference": "American",
+    "location": "Home",
+    "pred_rank": 29,
+    "rank_2026": 38,
+    "opp_p_top25": null,
+    "p_win": 0.676,
+    "p_tie": 0.189,
+    "p_loss": 0.135,
+    "rpi_value": 0.693,
+    "travel_mode": "Home",
+    "miles": 0,
+    "hours": 0.0,
+    "cost": 0,
+    "locked": false,
+    "owed": false
+   },
+   {
+    "team_id": "D159",
+    "name": "Princeton University",
+    "conference": "Ivy League",
+    "location": "Home",
+    "pred_rank": 79,
+    "rank_2026": 86,
+    "opp_p_top25": null,
+    "p_win": 0.802,
+    "p_tie": 0.127,
+    "p_loss": 0.071,
+    "rpi_value": 0.6402,
+    "travel_mode": "Home",
+    "miles": 0,
+    "hours": 0.0,
+    "cost": 0,
+    "locked": false,
+    "owed": false
+   },
+   {
+    "team_id": "D258",
+    "name": "University of Kansas",
+    "conference": "Big 12",
+    "location": "Home",
+    "pred_rank": 14,
+    "rank_2026": 15,
+    "opp_p_top25": null,
+    "p_win": 0.531,
+    "p_tie": 0.24,
+    "p_loss": 0.229,
+    "rpi_value": 0.6321,
+    "travel_mode": "Home",
+    "miles": 0,
+    "hours": 0.0,
+    "cost": 0,
+    "locked": false,
+    "owed": false
+   },
+   {
+    "team_id": "D259",
+    "name": "University of Kentucky",
+    "conference": "SEC",
+    "location": "Home",
+    "pred_rank": 20,
+    "rank_2026": 35,
+    "opp_p_top25": null,
+    "p_win": 0.582,
+    "p_tie": 0.225,
+    "p_loss": 0.193,
+    "rpi_value": 0.6316,
+    "travel_mode": "Home",
+    "miles": 0,
+    "hours": 0.0,
+    "cost": 0,
+    "locked": false,
+    "owed": false
+   },
+   {
+    "team_id": "D038",
+    "name": "Clemson University",
+    "conference": "ACC",
+    "location": "Away",
+    "pred_rank": 28,
+    "rank_2026": 28,
+    "opp_p_top25": null,
+    "p_win": 0.431,
+    "p_tie": 0.259,
+    "p_loss": 0.31,
+    "rpi_value": 0.5549,
+    "travel_mode": "Fly",
+    "miles": 882,
+    "hours": 6.6,
+    "cost": 13500,
+    "locked": false,
+    "owed": false
+   }
+  ]
+ },
+ "solver": {
+  "engine": "gurobipy",
+  "seconds": 0.372,
+  "candidate_games": 424,
+  "schedules_compared": 12,
+  "total_seconds": 10.6
+ },
+ "at_large_cutoff_rpi": 0.5275
+}

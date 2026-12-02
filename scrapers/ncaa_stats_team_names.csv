@@ -1,0 +1,361 @@
+ncaa_stats_team,team_id
+A&M-Corpus Christi Islanders,D206
+Abilene Christian Wildcats,D001
+Air Force Falcons,D220
+Akron Zips,D225
+Alabama Crimson Tide,D226
+Alabama A&M Bulldogs,D002
+Alabama St. Lady Hornets,D003
+UAlbany Great Danes,D223
+Alcorn Lady Braves,D004
+American Eagles,D005
+App State Mountaineers,D006
+Arizona Wildcats,D228
+Arizona St. Sun Devils,D007
+Ark.-Pine Bluff Lady Lions,D231
+Arkansas Razorbacks,D230
+Arkansas St. Red Wolves,D008
+Army West Point Black Knights,D221
+Auburn Tigers,D009
+Austin Peay Governors,D010
+Ball St. Cardinals,D011
+Baylor Lady Bears,D012
+Bellarmine Knights,D013
+Belmont Bruins,D014
+Binghamton Bearcats,D015
+Boise St. Broncos,D016
+Boston College Eagles,D017
+Boston U. Terriers,D018
+Bowling Green Falcons,D019
+Brown Bears,D021
+Bryant Bulldogs,D022
+Bucknell Bison,D023
+Buffalo Bulls,D224
+Butler Bulldogs,D024
+BYU Cougars,D020
+Cal Poly Mustangs,D026
+Cal St. Fullerton Titans,D029
+California Golden Bears,D232
+California Baptist Lancers,D025
+Campbell Camels,D032
+Canisius Golden Griffins,D033
+Central Ark.  Sugar Bears,D239
+Central Conn. St. Blue Devils,D034
+Central Mich. Chippewas,D035
+Charleston So. Buccaneers,D036
+Charlotte 49ers,D213
+Chattanooga Mocs,D310
+Chicago St. Cougars,D037
+Cincinnati Bearcats,D241
+Clemson Tigers,D038
+Cleveland St. Vikings,D039
+Coastal Carolina Chanticleers,D040
+Col. of Charleston Cougars,D042
+Colgate Raiders,D041
+Colorado Buffaloes,D242
+Colorado Col. Tigers,D044
+Colorado St. Rams,D045
+Columbia Lions,D046
+Cornell Big Red,D047
+Creighton Bluejays,D048
+CSU Bakersfield Roadrunners,D027
+CSUN Matadors,D030
+Dartmouth Big Green,D049
+Davidson Wildcats,D050
+Dayton Flyers,D244
+Delaware Blue Hens,D245
+Delaware St. Hornets,D052
+Denver Pioneers,D246
+DePaul Blue Demons,D051
+Detroit Mercy Titans,D247
+Utah Tech Trailblazers,D329
+Drake Bulldogs,D053
+Drexel Dragons,D054
+Duke Blue Devils,D055
+Duquesne Dukes,D056
+East Carolina Pirates,D057
+Eastern Ill. Panthers,D060
+Eastern Ky. Colonels,D061
+Eastern Mich. Eagles,D062
+Eastern Wash. Eagles,D063
+Elon Phoenix,D064
+ETSU Buccaneers (Bucs),D058
+Evansville Purple Aces,D248
+Fairfield Stags,D065
+Fairleigh Dickinson Knights,D066
+FGCU Eagles,D068
+FIU Panthers,D069
+Fla. Atlantic Owls,D067
+Florida Gators,D249
+Florida St. Seminoles,D070
+Fordham Rams,D071
+Fresno St. Bulldogs,D028
+Furman Paladins,D072
+Ga. Southern Eagles,D077
+Gardner-Webb Runnin' Bulldogs,D073
+George Mason Patriots,D074
+George Washington Colonials,D075
+Georgetown Hoyas,D076
+Georgia Bulldogs,D250
+Georgia St. Panthers,D078
+Gonzaga Bulldogs,D079
+Grambling Lady Tigers,D080
+Grand Canyon Lopes,D081
+Green Bay Phoenix,D322
+Hampton Lady Pirates,D082
+Hartford Hawks,D251
+Harvard Crimson,D083
+Hawaii Rainbow Wahine,D252
+High Point Panthers,D084
+Hofstra Pride,D085
+Holy Cross Crusaders,D043
+Houston Cougars,D253
+Houston Baptist Huskies,D086
+Howard Bison,D087
+Idaho Vandals,D254
+Idaho St. Bengals,D088
+Illinois Fighting Illini,D256
+Illinois St. Redbirds,D089
+Indiana Hoosiers,D092
+Indiana St. Sycamores,D090
+Iona Gaels,D093
+Iowa Hawkeyes,D257
+Iowa St. Cyclones,D094
+IUPUI Jaguars,D091
+Jackson St. Lady Tigers,D095
+Jacksonville Dolphins,D097
+Jacksonville St. Gamecocks,D096
+James Madison Dukes,D098
+Kansas Jayhawks,D258
+Kansas City Kangaroos,D274
+Kansas St. Wildcats,D099
+Kennesaw St. Owls,D100
+Kent St. Golden Flashes,D101
+Kentucky Wildcats,D259
+La Salle Explorers,D102
+Lafayette Leopards,D103
+Lamar University Cardinals,D104
+Lehigh Mountain Hawks,D106
+Liberty Lady Flames,D107
+Lipscomb Bisons,D109
+Little Rock Trojans,D229
+LIU Sharks,D111
+LMU (CA) Lions,D115
+Long Beach St. Beach,D110
+Longwood Lancers,D112
+Louisiana Ragin' Cajuns,D261
+Louisiana Tech Lady Techsters,D114
+Louisville Cardinals,D262
+Loyola Chicago Ramblers,D116
+Loyola Maryland Greyhounds,D117
+LSU Tigers,D113
+Maine Black Bears,D263
+Manhattan Jaspers,D118
+Marist Red Foxes,D119
+Marquette Golden Eagles,D120
+Marshall Thundering Herd,D121
+"Maryland Terrapins, Terps",D265
+Massachusetts Minutewomen,D267
+McNeese Cowgirls,D122
+Memphis Tigers,D268
+Mercer Bears,D123
+Merrimack Warriors,D125
+Miami (FL) Hurricanes,D269
+Miami (OH) RedHawks,D126
+Michigan Wolverines,D270
+Michigan St. Spartans,D127
+Middle Tenn. Blue Raiders,D128
+Milwaukee Panthers,D324
+Minnesota Golden Gophers,D271
+Mississippi St. Bulldogs,D129
+Mississippi Val. Devilettes,D130
+Missouri Tigers,D273
+Missouri St. Bears,D131
+Monmouth Hawks,D132
+Montana Grizzlies,D275
+Morehead St. Eagles,D133
+Mount St. Mary's Mountaineers,D134
+Murray St. Racers,D135
+Navy Midshipmen,D222
+NC State Wolfpack,D140
+Nebraska Cornhuskers,D277
+Nevada Wolf Pack,D279
+New Hampshire Wildcats,D280
+New Mexico Lobos,D282
+New Mexico St. Aggies,D137
+Niagara Purple Eagles,D138
+Nicholls Colonels,D139
+NIU Huskies,D144
+NJIT Highlanders,D136
+North Ala. Lions,D283
+North Carolina Tar Heels,D286
+North Dakota Fighting Hawks,D287
+North Dakota St. Bison,D141
+North Florida Ospreys,D288
+North Texas Mean Green,D289
+Northeastern Huskies,D142
+Northern Ariz. Lumberjacks,D143
+Northern Colo. Bears,D290
+Northern Ky. Norse,D145
+Northwestern Wildcats,D147
+Northwestern St. Lady Demons,D146
+Notre Dame Fighting Irish,D292
+Oakland Golden Grizzlies,D148
+Ohio Bobcats,D149
+Ohio St. Buckeyes,D212
+Oklahoma Sooners,D293
+Oklahoma St. Cowgirls,D150
+Old Dominion Monarchs,D151
+Ole Miss Rebels,D272
+Omaha Mavericks,D276
+Oral Roberts Golden Eagles,D152
+Oregon Ducks,D294
+Oregon St. Beavers,D153
+Pacific Tigers,D327
+Penn Quakers,D295
+Penn St. Nittany Lions,D154
+Pepperdine Waves,D155
+Pittsburgh Panthers,D296
+Portland Pilots,D297
+Portland St. Vikings,D156
+Prairie View Lady Panthers,D157
+Presbyterian Blue Hose,D158
+Princeton Tigers,D159
+Providence Friars,D160
+Purdue Boilermakers,D161
+Purdue Fort Wayne Mastodons,D162
+Quinnipiac Bobcats,D164
+Radford Highlanders,D165
+Rhode Island Rams,D298
+Rice Owls,D166
+Richmond Spiders,D299
+Rider Broncs,D167
+Robert Morris Colonials,D168
+Rutgers Scarlet Knights,D169
+Sacramento St. Hornets,D031
+Sacred Heart Pioneers,D170
+Saint Francis (PA) The Red Flash,D171
+Saint Joseph's Hawks,D172
+Saint Louis Billikens,D173
+Saint Mary's (CA) Gaels,D174
+Saint Peter's Peacocks,D175
+Sam Houston Bearkats,D176
+Samford Bulldogs,D177
+San Diego Toreros,D300
+San Diego St. Aztecs,D178
+San Francisco Dons,D301
+San Jose St. Spartans,D179
+Santa Clara Broncos,D180
+Seattle U Redhawks,D181
+Seton Hall Pirates,D182
+SFA Ladyjacks,D197
+Siena Saints,D183
+SIUE Cougars,D188
+SMU Mustangs,D190
+South Alabama Jaguars,D302
+South Carolina Gamecocks,D304
+South Carolina St. Lady Bulldogs,D184
+South Dakota Coyotes,D305
+South Dakota St. Jackrabbits,D185
+South Fla. Bulls,D306
+Southeast Mo. St. Redhawks,D186
+Southeastern La. Lady Lions,D187
+Southern California Trojans,D307
+Southern Ill. Salukis,D189
+Southern Miss. Golden Eagles,D215
+Southern U. Lady Jaguars,D191
+Southern Utah Thunderbirds,D192
+St. Bonaventure Bonnies,D193
+St. Francis Brooklyn Terriers,D194
+St. John's (NY) Red Storm,D195
+St. Thomas (MN) Tommies,D309
+Stanford Cardinal,D196
+Stetson Hatters,D198
+Stony Brook Seawolves,D200
+Syracuse Orange,D201
+TCU Horned Frogs,D207
+Temple Owls,D203
+Tennessee Volunteers,D312
+Tennessee Tech Golden Eagles,D204
+Texas Longhorns,D313
+Texas A&M Aggies,D205
+Texas Southern Lady Tigers,D208
+Texas St. Bobcats,D209
+Texas Tech Red Raiders,D210
+"The Citadel Bulldogs, Cadets",D211
+Toledo Rockets,D316
+Towson Tigers,D218
+Troy Trojans,D219
+Tulsa Golden Hurricane,D217
+UAB Blazers,D227
+UC Davis Aggies,D233
+UC Irvine Anteaters,D234
+UC Riverside Highlanders,D236
+UC San Diego Tritons,D237
+UC Santa Barbara Gauchos,D238
+UCF Knights,D240
+UCLA Bruins,D235
+UConn Huskies,D243
+UIC Flames,D255
+UIW Cardinals,D326
+ULM Warhawks,D260
+UMass Lowell River Hawks,D266
+UMBC Retrievers,D264
+UNC Asheville Bulldogs,D284
+UNC Greensboro Spartans,D214
+UNCW Seahawks,D285
+UNI Panthers,D291
+UNLV Lady Rebels,D278
+USC Upstate Spartans,D303
+UT Martin Skyhawks,D311
+Utah Utes,D317
+Utah St. Aggies,D328
+Utah Valley Wolverines,D330
+UTEP Miners,D314
+UTRGV Vaqueros,D216
+UTSA Roadrunners,D315
+Valparaiso Beacons,D331
+Vanderbilt Commodores,D332
+VCU Rams,D334
+Vermont Catamounts,D318
+Villanova Wildcats,D333
+Virginia Cavaliers,D319
+Virginia Tech Hokies,D336
+VMI,D335
+Wagner Seahawks,D337
+Wake Forest Demon Deacons,D338
+Washington Huskies,D320
+Washington St. Cougars,D339
+Weber St. Wildcats,D340
+West Virginia Mountaineers,D341
+Western Caro. Catamounts,D342
+Western Ill. Leathernecks,D343
+Western Ky. Lady Toppers,D344
+Western Mich. Broncos,D345
+William & Mary Tribe,D346
+Winthrop Eagles,D347
+Wisconsin Badgers,D323
+Wofford Terriers,D348
+Wright St. Raiders,D349
+Wyoming Cowgirls,D325
+Xavier Musketeers,D350
+Yale Bulldogs,D351
+Youngstown St. Penguins,D352
+FDU Knights,D066
+Houston Christian Huskies,D086
+Kansas City Roos,D274
+Lindenwood Lions,D108
+Nebraska Huskers,D277
+Queens (NC) Royals,D163
+Southern Ind. Screaming Eagles,D308
+Stonehill Skyhawks,D199
+Tarleton St. Texans,D202
+Tex. A&M-Commerce Lions,D059
+Baylor Bears,D012
+George Washington Revolutionaries,D075
+Le Moyne Dolphins,D105
+Central Ark. Bears,D239
+IU Indy Jaguars,D091
+Saint Francis The Red Flash,D171
+East Texas A&M Lions,D059
+UNLV Rebels,D278

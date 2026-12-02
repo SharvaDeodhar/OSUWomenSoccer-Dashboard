@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Non-Conference Schedule Optimizer · Ohio State Women's Soccer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="eyebrow">Ohio State Women's Soccer</div>
+    <h1>Non-Conference Schedule Optimizer</h1>
+  </div>
+</header>
+
+<form id="constraints" class="inputs" aria-label="Constraints" onsubmit="return false">
+  <div class="wrap bar">
+    <fieldset>
+      <legend>Schedule</legend>
+      <label>Slots<input type="number" name="slots" min="1" max="10"></label>
+      <label>Min home<input type="number" name="min_home" min="0" max="10"></label>
+      <label>Min away<input type="number" name="min_away" min="0" max="10"></label>
+      <label>Max away trips<input type="number" name="max_away" min="0" max="10"></label>
+    </fieldset>
+    <fieldset>
+      <legend>Opponents (predicted rank)</legend>
+      <label>Min vs top 50<input type="number" name="min_top50" min="0" max="10"></label>
+      <label>Min vs top 25<input type="number" name="min_top25" min="0" max="10"></label>
+      <label>Max vs top 25<input type="number" name="max_top25" min="0" max="10"></label>
+      <label>Max per conf<input type="number" name="max_per_conf" min="1" max="10"></label>
+    </fieldset>
+    <fieldset>
+      <legend>Travel</legend>
+      <label>Budget $<input type="number" name="max_budget" min="0" step="500" placeholder="any"></label>
+      <label>Max flights<input type="number" name="max_flights" min="0" max="10" placeholder="any"></label>
+      <label>Max miles<input type="number" name="max_miles" min="0" step="100" placeholder="any"></label>
+      <label>Max hours<input type="number" name="max_hours" min="0" step="1" placeholder="any"></label>
+    </fieldset>
+    <label class="wide">Owed return games<textarea name="owed_text" rows="1" placeholder="UNC Wilmington - Home (one per line)"></textarea></label>
+    <label class="wide">Never schedule<span class="addrow"><input type="text" id="exTeam" list="teamList" placeholder="Search a team…"><button type="button" class="small" id="exAdd">Add</button></span></label>
+    <button type="button" class="run" id="runBtn" disabled>Loading…</button>
+  </div>
+  <div class="wrap subbar">
+    <div class="chips" id="chips"></div>
+    <span class="runnote" id="runNote"></span>
+  </div>
+</form>
+
+<main class="wrap results">
+  <div id="message" class="message hidden"></div>
+
+  <section class="kpis" aria-label="Results summary">
+    <div class="card kpi"><div class="label">Predicted RPI rank</div><div class="big" id="kRank">–</div><div class="sub" id="kRankSub"></div></div>
+    <div class="card kpi"><div class="label">At-large bid chance</div><div class="big red" id="kBid">–</div><div class="sub">NCAA tournament at-large</div></div>
+    <div class="card kpi"><div class="label">Top-16 seed chance</div><div class="big" id="kSeed">–</div><div class="sub">Allows for our rank vs. the NCAA's</div></div>
+    <div class="card kpi"><div class="label">Non-conf record W - T - L</div><div class="big" id="kRec">–</div><div class="sub" id="kRecSub"></div></div>
+  </section>
+
+  <div class="two">
+    <section class="card" aria-label="Where the schedule lands">
+      <h2>Where the schedule lands</h2>
+      <div class="lands" id="lands" role="img" aria-label="Predicted RPI with its 80% range, against the at-large cutoff"></div>
+      <div class="cardfoot">
+        <div class="legend">
+          <span><i class="dot"></i>This schedule (<b id="lOpt">–</b>)</span>
+          <span><i class="sw ci"></i>80% confidence range</span>
+          <span><i class="sw zone"></i>At-large range</span>
+          <span class="muted"><i class="sw sim"></i>4,000 simulated seasons</span>
+        </div>
+        <div id="certainty"></div>
+      </div>
+    </section>
+    <section class="card" aria-label="Where OSU could finish">
+      <h2>Where OSU could finish</h2>
+      <div class="cum" id="cum"></div>
+      <div class="cardfoot muted">Chance of finishing at that rank or better. Top 16 = seed line.</div>
+    </section>
+  </div>
+
+  <section aria-label="Recommended games">
+    <div class="sechead"><h2>Recommended non-conference games</h2><span class="muted"><b class="home">■</b> Home &nbsp;<b class="away">■</b> Away</span></div>
+    <div class="games" id="games"><div class="empty">Click <b>Run optimizer</b> to build a schedule.</div></div>
+  </section>
+
+  <div class="season-row">
+    <section class="card" aria-label="Full season">
+      <div class="sechead"><h2>Full season · win chance by game</h2><span class="muted"><b class="home">■</b> Home &nbsp;<b class="away">■</b> Away &nbsp;<b class="neutral">■</b> Neutral</span></div>
+      <div id="season"></div>
+    </section>
+    <div class="stack">
+      <section class="card" aria-label="Expected record">
+        <h2>Expected record · W - T - L</h2>
+        <div id="records"></div>
+      </section>
+      <section class="card" aria-label="Travel">
+        <div class="travel-head"><h2>Travel</h2><a class="btn-link" href="/travel">Enter our travel costs →</a></div>
+        <div class="est" id="tEst">Travel costs are estimates.</div>
+        <div class="travel">
+          <div><span class="label">Cost</span><span class="mid" id="tCost">–</span></div>
+          <div><span class="label">Trips / flights</span><span class="mid" id="tTrips">–</span></div>
+          <div><span class="label">Distance</span><span class="mid" id="tMiles">–</span></div>
+          <div><span class="label">Travel time</span><span class="mid" id="tHours">–</span></div>
+        </div>
+        <div class="cardfoot muted" id="tNote">Non-conference only. Trips of 400+ road miles fly; shorter trips go by bus.</div>
+      </section>
+    </div>
+  </div>
+
+  <footer class="muted small">RPI = 0.25 × WP + 0.50 × OWP + 0.25 × OOWP. “RPI if win / tie / loss” on each game = OSU's expected season RPI if that game ends that way and every other game goes as predicted. Ranks are our RPI calculation, not official NCAA ranks.</footer>
+</main>
+
+<datalist id="teamList"></datalist>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
