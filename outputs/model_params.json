@@ -1,13 +1,13 @@
 {
  "model": "score ratings v2",
  "weights": {
-  "rating_last": 0.8037357026596672,
-  "rating_2_ago": 0.3574433868320806,
-  "conf_rating_last": 0.34504987871202736,
-  "continuity_starts": 0.5447421439415676,
-  "continuity_goals": 0.6403269568976208,
-  "home_edge_h": 0.35517142346094505,
-  "tie_band_c": 0.6608547441115684
+  "rating_last": 0.803736008502629,
+  "rating_2_ago": 0.3574433517532963,
+  "conf_rating_last": 0.3450489710184977,
+  "continuity_starts": 0.5447430483491051,
+  "continuity_goals": 0.640327756115674,
+  "home_edge_h": 0.3551715271920045,
+  "tie_band_c": 0.6608547815458056
  },
  "drift_sd": 0.75,
  "rank_sd": 6.0,
@@ -15,22 +15,22 @@
  "goal_cap": 3,
  "scenarios": {
   "Base": {
-   "osu_strength": 4.1615732037248385,
+   "osu_strength": 4.162074702788851,
    "G_conf": 13,
-   "rpi_conf_mean": 0.5839947526653901,
-   "conf_rpi_total": 7.591931784650072
+   "rpi_conf_mean": 0.5838043779613189,
+   "conf_rpi_total": 7.589456913497146
   },
   "Typical": {
-   "osu_strength": 4.074044053358972,
+   "osu_strength": 4.0742115654763404,
    "G_conf": 13,
-   "rpi_conf_mean": 0.5801858699751407,
-   "conf_rpi_total": 7.542416309676828
+   "rpi_conf_mean": 0.5799871562311518,
+   "conf_rpi_total": 7.5398330310049735
   },
   "Down": {
-   "osu_strength": 3.9063780058301845,
+   "osu_strength": 3.906378401962314,
    "G_conf": 13,
-   "rpi_conf_mean": 0.572699793767941,
-   "conf_rpi_total": 7.445097318983233
+   "rpi_conf_mean": 0.5725007889106196,
+   "conf_rpi_total": 7.442510255838055
   }
  },
  "default_slots": 6,
@@ -124,7 +124,7 @@
   "New: + rating two seasons ago": 0.9139,
   "New: + conference strength": 0.9112,
   "New: + roster continuity (final)": 0.9039,
-  "XGBoost (same inputs, both teams)": 0.9232
+  "XGBoost (same inputs, both teams)": 0.9216
  },
  "judge_on_top_n": 100,
  "tracking_buffer_pred_rank": 175
