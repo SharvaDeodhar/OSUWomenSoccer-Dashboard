@@ -348,6 +348,7 @@ def evaluate_schedule(base: League, schedule, theta, bands, n_sims=2000, drift_s
         "p_rank_top25": float(np.mean(rank <= 25)), "p_rank_top50": float(np.mean(rank <= 50)),
         "n_games": int(lg.n_games[i]),
         "_rpi": rpi, "_rank": rank,
+        "_league_rpi": res["RPI"], "_osu_index": i,     # every team's simulated RPI, for re-ranking OSU after fixed results
     }
 
 

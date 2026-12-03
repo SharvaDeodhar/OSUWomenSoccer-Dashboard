@@ -22,7 +22,9 @@ import optimizer as op, rpi_core as rc
 pd.set_option("display.width", 200); pd.set_option("display.max_columns", 30)
 t0 = time.time(); D = op.data(); print(f"Loaded predictions and workbook in {time.time()-t0:.1f}s")
 print("Stored predictions:", D["P"]["model"] if "model" in D["P"] else "model v3", "|", len(D["pred"]), "game rows")
-pd.DataFrame([{"input": k, "default": v} for k, v in op.DEFAULTS.items()])""")
+# The optimizer has no default limits: a blank limit is not applied. This notebook uses one example set of coach inputs.
+EXAMPLE = {"slots": 6, "min_home": 4, "min_away": 1, "max_away": 2, "min_top50": 1, "max_top25": 2, "max_per_conf": 2, "max_flights": 1}
+pd.DataFrame([{"input": k, "example value": EXAMPLE.get(k, "(blank = no limit)")} for k in op.INPUT_KEYS if k not in ("locked", "excluded", "owed_text")])""")
 
 md("""## 1. The model
 **Decision:** $x_{t,\\ell} = 1$ if OSU plays team $t$ at location $\\ell \\in$ {Home, Away}. Neutral sites are off for now (an assumption on the workbook's Assumptions to Check tab).
@@ -49,18 +51,17 @@ so maximising $\\sum \\text{rpi\\_value}\\,x$ is exact.
 | Travel budget / max flights / max road miles / max travel hours | $\\sum \\text{cost}\\,x \\le B$, $\\sum \\text{fly}\\,x \\le F$, $\\sum \\text{miles}\\,x \\le M$, $\\sum \\text{hours}\\,x \\le H$ |
 | Lock a game, owed return games (text box) | $x_{t,\\ell} = 1$ |
 | Never schedule | team removed |
-| *(fixed rule, not an input)* top-50 teams of 2026 only away; teams ranked worse than 150 only home | $x_{t,\\ell}$ removed where the rule forbids it (locked / owed games are exempt) |
 
 **Travel cost per game:** bus trips (under 400 road miles each way) cost round-trip road miles × $3.50; flights cost a 30-person party × $450 airfare. These are placeholder rates (not coach inputs) until Athletics shares real ones.
 
-**Fixed assumptions (not dashboard inputs):** OSU's Base strength scenario; home / away only; the two site rules above; the travel rates.
+**Fixed assumptions (not dashboard inputs):** OSU's Base strength scenario; home / away only; the travel rates. (An earlier version also limited top-50 teams to away games and teams ranked below 150 to home games; OSU's own 2022–26 schedules contradict both, so they are off.)
 
-**Size:** about 560 candidate games under the default rules (about 1,000 with the rules off), well inside Gurobi's free license limit of 2,000 variables.
+**Size:** about 660 candidate games (each eligible team home or away), well inside Gurobi's free license limit of 2,000 variables.
 
 **Solver:** `gurobipy` when it is installed with a valid license. Gurobi's free license ships with gurobipy 13+ (Python 3.10 or newer); on older Python, or without a license, the optimizer switches to **HiGHS**, the free solver inside scipy, which finds the same exact optimum (checked below). To use Gurobi on Python 3.9, install a free Gurobi academic license.""")
 
-md("## 2. Default run")
-code("""t0 = time.time(); R0 = op.optimize({}, include_reference=True); print(f"{time.time()-t0:.1f}s (Gurobi: {R0['solver']['seconds']}s)")
+md("## 2. Example run (the example inputs above)")
+code("""t0 = time.time(); R0 = op.optimize(EXAMPLE, include_reference=True); print(f"{time.time()-t0:.1f}s (Gurobi: {R0['solver']['seconds']}s)")
 def show(res, label=""):
     if not res["ok"]:
         print("NO SCHEDULE:", res["error"]); return
@@ -87,7 +88,7 @@ ax.yaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0%}")); ax.axv
 ax.set_title("OSU 2027 (Base): chance of finishing at each rank or better"); ax.legend(frameon=False); plt.tight_layout()
 plt.savefig("outputs/optimizer_rank_curve.png", dpi=130); plt.show()""")
 md("""**Choosing on all three goals:** the 12 schedules Gurobi lists are within a few thousandths of expected RPI of each other; the simulation then separates them on at-large and top-16 seed chances.""")
-code("""x = op.clean_inputs({}); c = op.candidates(x)
+code("""x = op.clean_inputs(EXAMPLE); c = op.candidates(x)
 sols, _, _, _ = op.solve(c, x, [], set(), n_solutions=12)
 evs = [op.simulate(list(zip(s.team_id, s.location)), "Base", n_sims=1500, seed=100 + k) for k, s in enumerate(sols)]
 best, tbl = op.pick_best(evs)
@@ -97,7 +98,7 @@ md("""**Reading this:** the optimizer replaces the 2026 slate (Clemson away; Kan
 
 md("""## 3. Check: does the linear expected RPI match the full simulation?
 The optimizer ranks schedules by the linear formula. Here the 12 best schedules under the default inputs are each simulated (whole Division I season, 2,000 seasons) and compared.""")
-code("""x = op.clean_inputs({}); c = op.candidates(x)
+code("""x = op.clean_inputs(EXAMPLE); c = op.candidates(x)
 sols, _, _, _ = op.solve(c, x, [], set(), n_solutions=12)
 rows = []
 G = D["P"]["scenarios"]["Base"]
@@ -112,10 +113,10 @@ lin_chk.round(4)""")
 md("""**Reading this:** the linear formula and the simulation agree to a few thousandths of RPI. The 12 best schedules are close enough that they differ by less than the simulation's noise, so any of them is a sound choice. That is why the dashboard lets coaches lock and exclude freely: swapping one of these games costs very little.""")
 
 md("""## 4. What coaches will try
-Each case is one dict of inputs, exactly what the dashboard sends when **Run optimizer** is clicked.""")
+Each case changes the example inputs, like a coach editing the boxes before clicking **Run optimizer**.""")
 code("""cases = {
     "A. Owed return game (text box) + lock Clemson away": {"owed_text": "UNC Wilmington - Home", "locked": [{"team_id": "D038", "location": "Away"}]},
-    "B. Exclude the default picks' top two": {"excluded": [g["team_id"] for g in R0["games"][:2]]},
+    "B. Exclude the example run's top two": {"excluded": [g["team_id"] for g in R0["games"][:2]]},
     "B2. Two away games required": {"min_away": 2, "max_away": 2},
     "C. Bus only, $5,000 travel budget": {"max_flights": 0, "max_budget": 5000},
     "D. At least 3 games vs. predicted top 50": {"min_top50": 3, "max_away": 3},
@@ -124,7 +125,7 @@ code("""cases = {
 }
 summ = []
 for name, inp in cases.items():
-    t0 = time.time(); res = op.optimize(inp); secs = time.time() - t0
+    t0 = time.time(); res = op.optimize({**EXAMPLE, **inp}); secs = time.time() - t0
     print(f"\\n=== {name}  ({secs:.0f}s)"); tbl = show(res)
     if tbl is not None: display(tbl[["name", "location", "pred_rank", "p_win", "p_loss", "rpi_value", "travel_mode", "cost", "locked", "owed"]])
     if res["ok"]:
@@ -135,8 +136,8 @@ summ.insert(0, {"case": "Default", "expected RPI": R0["summary"]["expected_rpi"]
 cases_tbl = pd.DataFrame(summ); cases_tbl.round(3)""")
 
 md("""## 5. Limits that cannot all hold
-When the inputs conflict, Gurobi finds the smallest set of limits that cannot hold together, and the dashboard shows them by name instead of a blank result. Example: no road trips, but five games against teams predicted top 50. Under the default rules only four such teams can come to Columbus (top-50 programs of 2026 only play OSU away).""")
-code("""bad = op.optimize({"slots": 6, "min_away": 0, "max_away": 0, "min_top50": 5})   # no trips, but 5 games vs. predicted top 50
+When the inputs conflict, Gurobi finds the smallest set of limits that cannot hold together, and the dashboard shows them by name instead of a blank result. Example: six slots, but at least four home games and at least three away games.""")
+code("""bad = op.optimize({"slots": 6, "min_home": 4, "min_away": 3})   # 4 + 3 games do not fit in 6 slots
 print(bad["error"])""")
 
 md("""## 6. Does the order of games matter?
@@ -166,7 +167,7 @@ md("""**Reading this:** OSU's non-conference games all fall in weeks 1–5 (the 
 md("""## 7. How many slots?""")
 code("""rows = []
 for n in [4, 5, 6, 7, 8]:
-    res = op.optimize({"slots": n, "min_home": min(4, n), "min_away": min(1, n - min(4, n)), "max_away": max(2, n - 4)})
+    res = op.optimize({**EXAMPLE, "slots": n, "min_home": min(4, n), "min_away": min(1, n - min(4, n)), "max_away": max(2, n - 4)})
     if res["ok"]:
         s = res["summary"]; rows.append({"slots": n, "expected RPI": s["expected_rpi"], "predicted rank": s["predicted_rank"],
                                          "P(top 25)": s["p_top25"], "P(at-large)": s["p_at_large"], "P(top-16 seed)": s["p_top16_seed"]})

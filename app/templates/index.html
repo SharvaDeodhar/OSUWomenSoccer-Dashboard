@@ -6,7 +6,7 @@
 <title>Non-Conference Schedule Optimizer · Ohio State Women's Soccer</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css', v=asset_v) }}">
 </head>
 <body>
 <header class="top">
@@ -20,7 +20,7 @@
   <div class="wrap bar">
     <fieldset>
       <legend>Schedule</legend>
-      <label>Slots<input type="number" name="slots" min="1" max="10"></label>
+      <label><span>Slots <span class="req" aria-hidden="true">*</span></span><input type="number" name="slots" required aria-required="true" min="1" max="10"></label>
       <label>Min home<input type="number" name="min_home" min="0" max="10"></label>
       <label>Min away<input type="number" name="min_away" min="0" max="10"></label>
       <label>Max away trips<input type="number" name="max_away" min="0" max="10"></label>
@@ -34,10 +34,10 @@
     </fieldset>
     <fieldset>
       <legend>Travel</legend>
-      <label>Budget $<input type="number" name="max_budget" min="0" step="500" placeholder="any"></label>
-      <label>Max flights<input type="number" name="max_flights" min="0" max="10" placeholder="any"></label>
-      <label>Max miles<input type="number" name="max_miles" min="0" step="100" placeholder="any"></label>
-      <label>Max hours<input type="number" name="max_hours" min="0" step="1" placeholder="any"></label>
+      <label>Budget $<input type="number" name="max_budget" min="0" step="500"></label>
+      <label>Max flights<input type="number" name="max_flights" min="0" max="10"></label>
+      <label>Max miles<input type="number" name="max_miles" min="0" step="100"></label>
+      <label>Max hours<input type="number" name="max_hours" min="0" step="1"></label>
     </fieldset>
     <label class="wide">Owed return games<textarea name="owed_text" rows="1" placeholder="UNC Wilmington - Home (one per line)"></textarea></label>
     <label class="wide">Never schedule<span class="addrow"><input type="text" id="exTeam" list="teamList" placeholder="Search a team…"><button type="button" class="small" id="exAdd">Add</button></span></label>
@@ -76,7 +76,7 @@
     <section class="card" aria-label="Where OSU could finish">
       <h2>Where OSU could finish</h2>
       <div class="cum" id="cum"></div>
-      <div class="cardfoot muted">Chance of finishing at that rank or better. Top 16 = seed line.</div>
+      <div class="cardfoot muted"><span>Chance of finishing at that rank or better.</span><span id="cumNote"></span></div>
     </section>
   </div>
 
@@ -87,7 +87,7 @@
 
   <div class="season-row">
     <section class="card" aria-label="Full season">
-      <div class="sechead"><h2>Full season · win chance by game</h2><span class="muted"><b class="home">■</b> Home &nbsp;<b class="away">■</b> Away &nbsp;<b class="neutral">■</b> Neutral</span></div>
+      <div class="sechead"><h2>Full season · game by game</h2><span class="muted"><b class="home">■</b> Home &nbsp;<b class="away">■</b> Away &nbsp;<b class="neutral">■</b> Neutral</span></div>
       <div id="season"></div>
     </section>
     <div class="stack">
@@ -113,6 +113,6 @@
 </main>
 
 <datalist id="teamList"></datalist>
-<script src="{{ url_for('static', filename='app.js') }}"></script>
+<script src="{{ url_for('static', filename='app.js', v=asset_v) }}"></script>
 </body>
 </html>

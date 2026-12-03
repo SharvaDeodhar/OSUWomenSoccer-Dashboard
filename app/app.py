@@ -17,6 +17,15 @@ sys.path.insert(0, str(ROOT))
 import optimizer as op  # noqa: E402
 
 app = Flask(__name__, template_folder="templates", static_folder="static")
+app.config["TEMPLATES_AUTO_RELOAD"] = True          # edited pages show up without a restart
+API_VERSION = 3                                    # bumped when the page and the server must change together
+
+
+@app.context_processor
+def asset_version():
+    """Add ?v=<last change time> to the CSS / JS links so the browser never runs an old copy of app.js."""
+    static = Path(app.static_folder)
+    return {"asset_v": int(max(f.stat().st_mtime for f in static.iterdir() if f.is_file())), "api_version": API_VERSION}
 _ready = threading.Event()
 
 
@@ -42,7 +51,7 @@ def status():
 def setup():
     _ready.wait()
     P = op.data()["P"]
-    return jsonify({"defaults": op.DEFAULTS, "teams": op.team_list(), 
+    return jsonify({"api_version": API_VERSION, "teams": op.team_list(), 
                     "at_large_cutoff_rpi": op.AT_LARGE_CUTOFF_RPI, "big_ten_games": P["scenarios"]["Base"]["G_conf"]})
 
 
@@ -54,6 +63,18 @@ def run_optimizer():
     except Exception as e:  # show the problem on the page instead of a blank result
         traceback.print_exc()
         return jsonify({"ok": False, "error": f"The optimizer stopped with an error: {e}"}), 500
+
+
+@app.post("/api/evaluate")
+def run_evaluate():
+    """Home/away switched on a game card, or results entered in the Full season table."""
+    _ready.wait()
+    b = request.get_json(force=True) or {}
+    try:
+        return jsonify(op.evaluate(b.get("inputs") or {}, b.get("games") or [], b.get("results"), b.get("conf")))
+    except Exception as e:
+        traceback.print_exc()
+        return jsonify({"ok": False, "error": f"Could not update the schedule: {e}"}), 500
 
 
 @app.get("/travel")

@@ -165,3 +165,58 @@ a.btn-link:hover { background: #FBE6E6; }
 .actions { display: flex; gap: 12px; align-items: center; }
 .rpi-if { font-family: var(--mono); font-size: 12px; color: #444; display: grid; grid-template-columns: auto 1fr; column-gap: 8px; }
 .rpi-if span:nth-child(odd) { color: var(--muted); }
+
+/* home/away switch on the game cards */
+.sitebtn { font: inherit; color: inherit; background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.55); border-radius: 4px;
+  padding: 0 6px; cursor: pointer; letter-spacing: 1px; text-transform: uppercase; }
+.sitebtn:hover { background: rgba(255,255,255,.3); }
+
+/* full season table */
+.season-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.season-table th { text-align: left; font-size: 12px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .5px;
+  padding: 6px 8px; border-bottom: 2px solid var(--ink); white-space: nowrap; }
+.season-table th.rescol .reset { margin-left: 12px; }
+.season-table td { padding: 9px 8px; border-bottom: 1px solid var(--soft); vertical-align: middle; }
+.season-table tr.grp td { font-weight: 700; font-size: 14px; padding-top: 16px; border-bottom: 1px solid #CFCFCF; }
+.season-table .sub { display: block; font-size: 12px; font-weight: 400; color: var(--muted); }
+.season-table tr.grp .sub { display: inline; margin-left: 8px; }
+.season-table td.gname { font-weight: 600; }
+.season-table .wtl.small { height: 8px; max-width: 220px; }
+.season-table .pcts { font-family: var(--mono); font-size: 11px; color: #444; }
+.season-table tfoot td { font-weight: 700; border-top: 2px solid var(--ink); border-bottom: none; padding-top: 12px; font-size: 15px; }
+.season-table td.fullrpi b { font-family: var(--cond); font-size: 22px; color: var(--red-dark); }
+.sitetag { display: inline-block; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: #fff;
+  padding: 2px 8px; border-radius: 4px; background: var(--red); }
+.sitetag.away { background: var(--away); } .sitetag.mix { background: var(--neutral); }
+.segs { display: inline-flex; border: 1px solid #C9C9C9; border-radius: 6px; overflow: hidden; }
+.seg { border: none; border-left: 1px solid #C9C9C9; background: #fff; padding: 4px 10px; font-weight: 700; font-size: 13px; cursor: pointer; }
+.seg:first-child { border-left: none; font-weight: 500; color: var(--muted); min-width: 66px; white-space: nowrap; }
+.seg.on { background: var(--ink); color: #fff; }
+.btrec { display: inline-flex; gap: 8px; }
+.btrec label { display: flex; align-items: center; gap: 4px; font-weight: 700; font-size: 13px; }
+.btrec input { width: 52px; padding: 4px 6px; border: 1px solid #C9C9C9; border-radius: 6px; font-family: var(--mono); }
+#btErr { color: var(--red-dark); }
+button.reset { font-size: 11px; padding: 3px 8px; text-transform: none; letter-spacing: 0; }
+button.reset:disabled { opacity: .45; cursor: default; }
+.ref-block { margin-top: 22px; display: flex; flex-direction: column; gap: 4px; }
+.message ul { margin: 6px 0 6px 18px; padding: 0; }
+
+/* Big Ten rows: site switch, two win-chance lines, add/remove */
+.sitetag.as-btn { border: none; cursor: pointer; font-family: inherit; }
+.sitetag.as-btn:hover { filter: brightness(1.15); }
+.hl { display: grid; grid-template-columns: 44px minmax(0, 220px) auto; gap: 8px; align-items: center; opacity: .55; }
+.hl + .hl { margin-top: 4px; }
+.hl.on { opacity: 1; }
+.hl.on .pcts { font-weight: 600; color: var(--ink); }
+.hlab { font-size: 11px; font-weight: 700; text-transform: uppercase; }
+.hlab.home { color: var(--red); } .hlab.away { color: var(--away); }
+.wtl.faded i { filter: saturate(.3); }
+button.swap { margin-left: 10px; font-size: 12px; padding: 3px 8px; }
+button.swap.add { margin-left: 0; color: var(--red-dark); border-color: #E7B4B4; }
+.season-table.bench { margin-top: 26px; }
+.season-table.bench th { text-transform: none; letter-spacing: 0; font-size: 15px; color: var(--ink); }
+.season-table.bench th .sub { display: inline; margin-left: 8px; font-size: 12px; font-weight: 400; color: var(--muted); }
+.benchrow td { background: #FAFAF8; }
+.cardfoot #cumNote { color: var(--ink); }
+.rescell { display: flex; align-items: center; white-space: nowrap; }
+.req { color: var(--red); font-weight: 700; }

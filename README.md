@@ -21,6 +21,19 @@ which finds the same exact optimum. The page shows which one ran ("Solved in …
   older gurobipy whose free license expired on Nov 23, 2026, so the optimizer switches to HiGHS automatically.
 - To use Gurobi: run with Python 3.10+ (for example Anaconda's Python), or install a free Gurobi academic license.
 
+## Editing a schedule by hand
+- **Limits:** a box left blank means no limit; only the number of slots is required. What you type is kept in the
+  browser, so a refresh keeps your own values (there are no built-in defaults on the dashboard).
+- **Home ⇄ Away** and **Fly ⇄ Bus** on a game card switch that game and re-score the whole dashboard (no
+  re-optimizing). A switch that breaks a limit still happens; the page scrolls up to a message naming the limit.
+- **Full season table:** every game of the season, each with its win / tie / loss chance and a result picker
+  (Pred. / W / T / L). The 2027 Big Ten schedule is not out, so the 12 Big Ten games start as the 2026 opponents and
+  sites (what the model assumes). Big Ten rows show both the home and the away chance; switch a game's site, remove
+  it, or add one of the 5 Big Ten teams not on the slate. **Reset to our predictions** clears entered results.
+- Entered results move OSU's RPI in each of the simulated seasons (only the WP part of those games changes), and OSU
+  is re-ranked against every other team's simulated RPI. Other teams' seasons stay as simulated. Changing the Big
+  Ten slate or a site re-runs the simulation.
+
 ## Travel costs
 Trip costs start as estimates (bus $3.50 per mile, flights $450 per person, 30 people). Staff can enter their own on
 the dashboard (**Travel → Enter our travel costs**): fixed cost per bus trip, bus model (fills in a typical MPG),
