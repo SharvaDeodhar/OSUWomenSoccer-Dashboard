@@ -94,21 +94,18 @@ Keep the Terminal window open while you use the dashboard; closing it stops the 
 
 ## Good to know
 
-- **These are predictions, not guarantees.** They come from simulating the 2027 season thousands of times. Ranks can
-  move a lot: for a team in the top 100, a typical miss is about 25 spots.
+- **These are predictions, not guarantees.** They come from simulating the 2027 season thousands of times.
 - **What the predictions use:** every team's results from the last two seasons, conference strength, and how much of
   last season's lineup returns. Recruits and transfers count once rosters are posted in the summer.
 - **The 2027 Big Ten schedule is not out yet.** Until it is, the dashboard assumes the same Big Ten opponents and
   home/away sites as 2026. Change them in the full season table to match the real schedule.
-- **RPI is our own calculation** of the NCAA formula, RPI = 0.25 × WP + 0.50 × OWP + 0.25 × OOWP, so it can differ
-  slightly from the NCAA's official numbers.
 - **Travel costs are estimates** (bus $3.50 per mile, flights $450 per person, 30 people) until staff enter real
   costs. Trips of 400 or more road miles each way fly; shorter trips go by bus.
 - **The data updates itself every morning.** If you use Git, run `git pull` to get the latest; otherwise download the
   ZIP again. Restart the dashboard afterwards.
-- **"The dashboard server is running an older version than this page":** stop the dashboard (Ctrl + C) and start it
+- **"If the dashboard server is running an older version than this page":** stop the dashboard (Ctrl + C) and start it
   again, then reload the page.
-- **The page does not open:** check the Terminal window is still open and use the exact address it printed (if 5050 is
+- **If the page does not open:** check the Terminal window is still open and use the exact address it printed (if 5050 is
   busy, it picks 5051 or the next free number).
 
 ---
