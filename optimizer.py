@@ -44,7 +44,7 @@ INPUT_KEYS = {
     "max_200plus": None,           # games vs teams predicted 200th or worse (not on the dashboard; usable from code)
     "max_per_conf": None,          # games vs any one conference
     "max_budget": None, "max_flights": None, "max_miles": None, "max_hours": None,
-    "locked": [],                  # [{"team_id": "D038", "location": "Away"}]
+    "locked": [],                  # [{"team_id": "D038", "location": "Away"}]; location "Either" = this team, home or away
     "excluded": [],                # ["D259", ...]
     "owed_text": "",               # one game per line, e.g. "UNC Wilmington - Home"; each line becomes a locked game
 }
@@ -209,7 +209,7 @@ def clean_inputs(raw: dict):
         x[k] = None if x[k] in (None, "") else int(float(x[k]))
     for k in ["max_budget", "max_miles", "max_hours"]:
         x[k] = None if x[k] in (None, "") else float(x[k])
-    x["locked"] = [g for g in (x["locked"] or []) if g.get("location") in SITES]
+    x["locked"] = [g for g in (x["locked"] or []) if g.get("location") in SITES + ("Either",)]
     x["excluded"] = list(x["excluded"] or []); x["owed_text"] = x["owed_text"] or ""
     x["scenario"] = SCENARIO
     return x
@@ -280,7 +280,11 @@ def build_rows(c: pd.DataFrame, x: dict, locked: list, excluded: set):
     key = list(zip(use.team_id, use.location))
     for g in locked:
         k = (g["team_id"], g["location"])
-        if k in key:
+        if g["location"] == "Either":                  # "Schedule" box: this team must be on the slate, home or away
+            v = (use.team_id == k[0]).values.astype(float)
+            if v.any():
+                add(f"lock[{k[0]},home or away]", v, 1, 1)
+        elif k in key:
             v = np.zeros(n); v[key.index(k)] = 1; add(f"lock[{k[0]},{k[1]}]", v, 1, 1)
     return use, use.rpi_value.values.astype(float), rows
 
@@ -393,10 +397,11 @@ def simulate(schedule, scenario, n_sims=N_SIMS_FINAL, seed=21, cache=False, conf
     if cache and key in _SIM_CACHE:
         return _SIM_CACHE[key]
     D = data(); P = D["P"]
-    if conf is None:
+    if conf is None and INCLUDE_TOURNAMENT:
         base, games = league(scenario), list(schedule)
     else:
-        base, games = league_without_osu(scenario), list(conf) + list(conf_template()[1]) + list(schedule)
+        regular = conf_template()[0] if conf is None else conf
+        base, games = league_without_osu(scenario), list(regular) + list(conf_template()[1]) + list(schedule)
     ev = rc.evaluate_schedule(base, games, theta(), D["bands"], n_sims=n_sims,
                               drift_sd=P["drift_sd"], rank_sd=P["rank_sd"], seed=seed)
     ev["_seed"] = seed
@@ -564,11 +569,21 @@ BUS_MPH = 55.0                  # bus trip hours = road miles / 55 (as in the wo
 FLIGHT_FIXED_HOURS, FLIGHT_MPH = 2.5, 540.0   # flight hours = 2.5 h at airports + miles / 540 (same table)
 
 
+INCLUDE_TOURNAMENT = False   # the Big Ten tournament game is left out of the season (record, table, RPI and rank)
+
+
 @lru_cache(maxsize=1)
 def conf_template():
-    """OSU's Big Ten games the model assumes for 2027, because the 2027 schedule is not out: the 2026 Big Ten games
-    with the same opponents and sites. Returns (12 regular-season games, the Big Ten tournament game), each a tuple
-    of (team_id, 'Home'|'Away'|'Neutral')."""
+    """OSU's Big Ten games the model assumes for 2027: the 12 regular-season games, plus the Big Ten tournament game
+    only if INCLUDE_TOURNAMENT. Returns (regular-season games, tournament games) as tuples of (team_id, site)."""
+    regular, tourn = conf_2026()
+    return regular, (tourn if INCLUDE_TOURNAMENT else ())
+
+
+@lru_cache(maxsize=1)
+def conf_2026():
+    """OSU's 2026 Big Ten games, which stand in for 2027 because the 2027 schedule is not out: same opponents and
+    sites. Returns (12 regular-season games, the Big Ten tournament game), each a tuple of (team_id, site)."""
     D = data(); g = D["d"]["games"]
     conf = D["d"]["opp_proj"].set_index("team_id")["conference_2026"]
     o = g[(g.season == 2026) & ((g.home_id == rc.OSU_ID) | (g.away_id == rc.OSU_ID)) & (g.counts_for_rpi == "Yes")]
@@ -624,11 +639,12 @@ def conf_total(regular: tuple, scenario: str = SCENARIO) -> float:
     """Sum of the Big Ten games' RPI values (12 regular season + tournament). For the assumed 2026 slate this is the
     simulated total; any change adds the difference in the games' RPI values."""
     P = data()["P"]["scenarios"][scenario]
-    if is_template(regular):
-        return P["conf_rpi_total"]
     tb = big_ten_table(scenario)
     val = lambda games: sum(tb.at[t, f"rpi_value_{l}"] for t, l in games)
-    return P["conf_rpi_total"] + val(regular) - val(conf_template()[0])
+    # the simulated total covers the 2026 slate with its tournament game; adjust for any change, and for leaving
+    # the tournament game out
+    total = P["conf_rpi_total"] - (0 if INCLUDE_TOURNAMENT else val(conf_2026()[1]))
+    return total if is_template(regular) else total + val(regular) - val(conf_template()[0])
 
 
 def big_ten_block(regular: tuple, results: dict | None = None, scenario: str = SCENARIO) -> dict:
@@ -685,7 +701,14 @@ def optimize(raw_inputs: dict, include_reference: bool = False) -> dict:
     excluded = set(x["excluded"]) - {g["team_id"] for g in locked}
     c = candidates(x)
     known = set(zip(c.team_id, c.location))
+    known_teams = set(c.team_id)
     for g in list(locked):
+        if g["location"] == "Either":
+            if g["team_id"] not in known_teams:
+                warnings.append(f"{data()['names'].get(g['team_id'], g['team_id'])} is not an eligible non-conference opponent "
+                                "(Big Ten team, or not Division I), so it was not scheduled.")
+                locked.remove(g)
+            continue
         if g["location"] not in SITES:
             warnings.append(f"{data()['names'].get(g['team_id'], g['team_id'])}: neutral-site games are off for now, so it was not locked. "
                             "Enter it as Home or Away.")
@@ -694,7 +717,7 @@ def optimize(raw_inputs: dict, include_reference: bool = False) -> dict:
             warnings.append(f"{data()['names'].get(g['team_id'], g['team_id'])} ({g['location']}) is not an eligible non-conference game "
                             "(Big Ten team, or not Division I), so it was not locked.")
             locked.remove(g)
-    lk_keys = {(g["team_id"], g["location"]) for g in locked}
+    lk_keys = {(g["team_id"], l) for g in locked for l in (SITES if g["location"] == "Either" else (g["location"],))}
     ow_keys = {(g["team_id"], g["location"]) for g in owed}
 
     sols, infeasible, secs, use = solve(c, x, locked, excluded, POOL)
@@ -767,8 +790,12 @@ def check_limits(x: dict, sched: pd.DataFrame, locked: list, owed: list, exclude
     for g in owed:
         if (g["team_id"], g["location"]) not in have:
             out.append(f"{nm(g['team_id'])} is owed as {'a home' if g['location'] == 'Home' else 'an away'} game.")
+    on = set(sched.team_id)
     for g in locked:
-        if (g["team_id"], g["location"]) not in have and g not in owed:
+        if g["location"] == "Either":
+            if g["team_id"] not in on:
+                out.append(f"{nm(g['team_id'])} is on your Schedule list but not on this schedule.")
+        elif (g["team_id"], g["location"]) not in have and g not in owed:
             out.append(f"{nm(g['team_id'])} is locked as {'a home' if g['location'] == 'Home' else 'an away'} game.")
     return out
 
@@ -810,7 +837,7 @@ def evaluate(raw_inputs: dict, games: list, results: dict | None = None, conf: l
     ev = simulate(keys, x["scenario"], cache=True, conf=regular)
     delta = results_delta(sched, results, regular, x["scenario"])
     ev2 = with_results(ev, delta)
-    lk_keys = {(g["team_id"], g["location"]) for g in locked + owed}
+    lk_keys = {(g["team_id"], l) for g in locked + owed for l in (SITES if g["location"] == "Either" else (g["location"],))}
     ow_keys = {(g["team_id"], g["location"]) for g in owed}
     problems = check_limits(x, sched, locked, owed, excluded)
     n_reg = len(conf_template()[0])

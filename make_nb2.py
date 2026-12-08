@@ -29,8 +29,8 @@ pd.DataFrame([{"input": k, "example value": EXAMPLE.get(k, "(blank = no limit)")
 md("""## 1. The model
 **Decision:** $x_{t,\\ell} = 1$ if OSU plays team $t$ at location $\\ell \\in$ {Home, Away}. Neutral sites are off for now (an assumption on the workbook's Assumptions to Check tab).
 
-**Step 1, Gurobi:** list the 12 best schedules by OSU's expected RPI. With the 13 Big Ten games fixed and the number of slots $N$ fixed,
-$$E[\\text{RPI}] = \\frac{\\text{Big Ten RPI total} + \\sum_{t,\\ell} \\text{rpi\\_value}_{t,\\ell}\\, x_{t,\\ell}}{13 + N}, \\qquad \\text{rpi\\_value} = 0.25\\,(P_{win} + \\tfrac13 P_{tie}) + 0.5\\,\\text{opp. win\\%} + 0.25\\,\\text{opp. OWP}$$
+**Step 1, Gurobi:** list the 12 best schedules by OSU's expected RPI. With the 12 Big Ten regular-season games fixed (the Big Ten tournament is left out) and the number of slots $N$ fixed,
+$$E[\\text{RPI}] = \\frac{\\text{Big Ten RPI total} + \\sum_{t,\\ell} \\text{rpi\\_value}_{t,\\ell}\\, x_{t,\\ell}}{12 + N}, \\qquad \\text{rpi\\_value} = 0.25\\,(P_{win} + \\tfrac13 P_{tie}) + 0.5\\,\\text{opp. win\\%} + 0.25\\,\\text{opp. OWP}$$
 so maximising $\\sum \\text{rpi\\_value}\\,x$ is exact.
 
 **Step 2, simulation:** each of the 12 schedules is simulated (1,500 whole Division I seasons) and ranked on **all three goals**: expected RPI, at-large chance and top-16 seed chance. The schedule with the best total rank is returned (ties go to higher expected RPI) and simulated again with 4,000 seasons for the numbers shown.
@@ -104,7 +104,7 @@ rows = []
 G = D["P"]["scenarios"]["Base"]
 for k, sch in enumerate(sols):
     ev = op.simulate(list(zip(sch.team_id, sch.location)), "Base", n_sims=2000, seed=300 + k)
-    rows.append({"schedule": k + 1, "linear expected RPI": (G["conf_rpi_total"] + sch.rpi_value.sum()) / (G["G_conf"] + len(sch)),
+    rows.append({"schedule": k + 1, "linear expected RPI": (op.conf_total(op.conf_template()[0]) + sch.rpi_value.sum()) / (op.n_conf(op.conf_template()[0]) + len(sch)),
                  "simulated mean RPI": ev["rpi_mean"], "predicted rank": ev["rank_point"], "P(at-large)": ev["p_at_large"], "P(top-16 seed)": ev["p_top16_seed"]})
 lin_chk = pd.DataFrame(rows)
 print(f"Largest gap linear vs. simulated: {(lin_chk['linear expected RPI'] - lin_chk['simulated mean RPI']).abs().max():.4f}; "

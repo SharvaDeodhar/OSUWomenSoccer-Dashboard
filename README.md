@@ -13,7 +13,7 @@ best chance at an NCAA at-large bid and a top-16 seed. It then shows how the who
 | | |
 |---|---|
 | **1** | **Enter your limits.** Type the number of non-conference games in **Slots**. Count any games you already owe. This is the only box you must fill in (marked with a red *). You can also limit home and away games, opponent strength and travel. Blank means no limit. |
-| **2** | **Add games you owe and teams to avoid.** List promised games under **Owed return games**, one per line, like "UNC Wilmington - Home." Use **Never schedule** to rule out a team. |
+| **2** | **Add games you owe, teams you want and teams to avoid.** List promised games under **Owed return games**, one per line, like "UNC Wilmington - Home." Use **Schedule** to make sure a team is on the schedule (home, away, or let the optimizer pick), and **Never schedule** to rule out a team. |
 | **3** | **Click Run Optimizer.** Your schedule usually appears in 10 to 20 seconds. |
 | **4** | **Read the results.** Start with the four large numbers at the top. Then look at the game cards. Red means home and dark gray means away. Each card shows our chance to win. |
 | **5** | **Make it yours.** Click **Lock** to keep a game or **Exclude** to drop it. Then click **Re-run Optimizer** to get a new schedule. Games you did not lock may change. |
@@ -44,7 +44,7 @@ bar is the group that includes OSU's predicted rank. Top 16 is the seed line.
 **Game cards:** opponent, home or away, how OSU travels, win chance, and **RPI if win / tie / loss**, which is OSU's
 expected season RPI if that game ends that way. Away cards also show the trip's travel time and cost.
 
-**Full season table:** all 19 games: the 6 non-conference games, 12 Big Ten games and the Big Ten tournament game.
+**Full season table:** all 18 regular-season games: the 6 non-conference games and the 12 Big Ten games. The Big Ten tournament is left out of the season record, RPI and rank.
 Each has its win, tie and loss chance and a result picker. The bottom row shows the full-season record, RPI and rank.
 The 5 Big Ten teams OSU does not play are listed underneath; use **Add to schedule** and **Remove** to swap them.
 

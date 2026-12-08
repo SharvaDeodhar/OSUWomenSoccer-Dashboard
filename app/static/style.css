@@ -220,3 +220,7 @@ button.swap.add { margin-left: 0; color: var(--red-dark); border-color: #E7B4B4;
 .cardfoot #cumNote { color: var(--ink); }
 .rescell { display: flex; align-items: center; white-space: nowrap; }
 .req { color: var(--red); font-weight: 700; }
+.addrow select { padding: 6px 6px; border: 1px solid #C9C9C9; border-radius: 6px; background: #fff; font-size: 13px; }
+.teamcol { flex: 1 1 360px; display: flex; flex-direction: column; gap: 8px; }
+.teamcol .wide { flex: 0 0 auto; }
+.teamcol + .run { align-self: flex-end; }

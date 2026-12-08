@@ -94,7 +94,7 @@ function findTeam(text) {
 // ------------------------------------------------------------------ locked / excluded
 function chips() {
   $("chips").innerHTML =
-    S.locked.map((g, i) => `<span class="chip lock">Locked: ${esc(short(S.byId[g.team_id]?.name || g.team_id))} · ${g.location}<button type="button" aria-label="Unlock" data-unlock="${i}">×</button></span>`).join("") +
+    S.locked.map((g, i) => `<span class="chip lock">${g.location === "Either" ? "Schedule" : "Locked"}: ${esc(short(S.byId[g.team_id]?.name || g.team_id))} · ${g.location === "Either" ? "home or away" : g.location}<button type="button" aria-label="Unlock" data-unlock="${i}">×</button></span>`).join("") +
     S.excluded.map((id, i) => `<span class="chip">Never: ${esc(short(S.byId[id]?.name || id))}<button type="button" aria-label="Remove" data-unex="${i}">×</button></span>`).join("");
 }
 document.addEventListener("click", (e) => {
@@ -110,6 +110,17 @@ function exclude() {
   $("exTeam").value = ""; chips(); markCards(); hideMsg();
 }
 $("exAdd").onclick = exclude;
+// "Schedule" box: the coach wants this team on the slate. Works like Lock; "Home or away" lets the optimizer pick the site.
+function include() {
+  const t = findTeam($("inTeam").value);
+  if (!t) return showMsg("Pick a team from the list to schedule.", true);
+  S.excluded = S.excluded.filter((x) => x !== t.team_id);
+  S.locked = S.locked.filter((g) => g.team_id !== t.team_id);
+  S.locked.push({ team_id: t.team_id, location: $("inSite").value });
+  $("inTeam").value = ""; $("inSite").value = "Either"; chips(); markCards(); hideMsg();
+}
+$("inAdd").onclick = include;
+$("inTeam").addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); include(); } });
 $("exTeam").addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); exclude(); } });
 
 // ------------------------------------------------------------------ run
@@ -308,8 +319,7 @@ function season(res, rec) {
         <tr class="grp"><td colspan="4">Big Ten regular season · ${bt.regular_season} games
           <span class="sub">${bt.schedule_released ? "" : `2027 schedule not released: ${bt.is_template ? `assumed to match ${bt.template_season} (same opponents and sites)` : "your edited slate"}. Switch sites or swap teams to match the real schedule.`}</span></td></tr>
         ${conf}
-        <tr class="grp"><td colspan="4">Big Ten tournament · ${bt.tournament} game assumed</td></tr>
-        ${tourn}
+        ${bt.tournament ? `<tr class="grp"><td colspan="4">Big Ten tournament · ${bt.tournament} game assumed</td></tr>${tourn}` : ""}
       </tbody>
       <tfoot><tr><td>Full season · ${n + bt.games} games</td><td></td><td>Record ${fmt(rec.full)}</td>
         <td class="fullrpi">RPI <b>${s.expected_rpi.toFixed(4)}</b> · Rank <b>#${s.predicted_rank}</b></td></tr></tfoot>
@@ -350,9 +360,9 @@ function records(s, rec) {
   const row = (cls, l, sub, r, w, t, lo) => `<div class="rrow ${cls}"><div><div class="l">${l}</div><div class="s">${sub}</div></div>
     <div><div class="v">${fmt(r)}</div><div class="s" style="text-align:right">${entered ? "Expected" : "Predicted"} ${tenths(w, t, lo)}</div></div></div>`;
   $("records").innerHTML =
-    row("main", "Full season", `${n + b.games} games · ${n + b.regular_season} regular season + ${b.tournament} tournament`, rec.full, W, T, L) +
+    row("main", "Full season", `${n + b.games} regular-season games` + (b.tournament ? ` + ${b.tournament} tournament` : ""), rec.full, W, T, L) +
     row("", "Non-conference", `${n} optimized games`, rec.nc, s.exp_wins, s.exp_ties, s.exp_losses) +
-    row("", "Big Ten", `${b.regular_season} regular season + ${b.tournament} tournament`, rec.bt, bu.W, bu.T, bu.L) +
+    row("", "Big Ten", `${b.regular_season} regular-season games` + (b.tournament ? ` + ${b.tournament} tournament` : ""), rec.bt, bu.W, bu.T, bu.L) +
     `<div class="s" style="font-size:12px;color:#6B6B6B">${entered ? "Includes the results you entered. " : ""}Whole-game records are the closest ones to the predictions that add up across the rows.</div>`;
 }
 
@@ -360,7 +370,7 @@ function records(s, rec) {
 function markCards() {
   document.querySelectorAll("#games .game").forEach((card) => {
     const id = card.dataset.team, loc = card.dataset.loc, owed = !!card.dataset.owed;
-    const lk = owed || S.locked.some((g) => g.team_id === id && g.location === loc), ex = !owed && S.excluded.includes(id);
+    const lk = owed || S.locked.some((g) => g.team_id === id && (g.location === loc || g.location === "Either")), ex = !owed && S.excluded.includes(id);
     card.classList.toggle("locked", lk); card.classList.toggle("excluded", ex);
     const [bl, be] = card.querySelectorAll(".acts button");
     bl.textContent = owed ? "Owed" : (lk ? "Locked" : "Lock"); bl.classList.toggle("on", lk); bl.setAttribute("aria-pressed", lk);
@@ -382,7 +392,7 @@ $("games").addEventListener("click", (e) => {
   if (act === "site") {
     const to = loc === "Home" ? "Away" : "Home";
     S.games = S.games.map((g) => (g.team_id === id ? { team_id: g.team_id, location: to } : g));   // a new site starts with the usual travel mode
-    S.locked = S.locked.map((g) => (g.team_id === id ? { ...g, location: to } : g));   // a locked game stays locked at its new site
+    S.locked = S.locked.map((g) => (g.team_id === id && g.location !== "Either" ? { ...g, location: to } : g));   // a locked game stays locked at its new site
     chips(); refresh(true); return;
   }
   if (act === "lock") {

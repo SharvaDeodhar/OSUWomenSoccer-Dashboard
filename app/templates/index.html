@@ -40,7 +40,10 @@
       <label>Max hours<input type="number" name="max_hours" min="0" step="1"></label>
     </fieldset>
     <label class="wide">Owed return games<textarea name="owed_text" rows="1" placeholder="UNC Wilmington - Home (one per line)"></textarea></label>
+    <div class="teamcol">
     <label class="wide">Never schedule<span class="addrow"><input type="text" id="exTeam" list="teamList" placeholder="Search a team…"><button type="button" class="small" id="exAdd">Add</button></span></label>
+    <label class="wide">Schedule<span class="addrow"><input type="text" id="inTeam" list="teamList" placeholder="Search a team…"><select id="inSite" aria-label="Site"><option value="Either">Home or away</option><option value="Home">Home</option><option value="Away">Away</option></select><button type="button" class="small" id="inAdd">Add</button></span></label>
+    </div>
     <button type="button" class="run" id="runBtn" disabled>Loading…</button>
   </div>
   <div class="wrap subbar">
