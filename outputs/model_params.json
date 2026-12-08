@@ -17,20 +17,20 @@
   "Base": {
    "osu_strength": 4.162074702788851,
    "G_conf": 13,
-   "rpi_conf_mean": 0.5838060485201907,
-   "conf_rpi_total": 7.589478630762479
+   "rpi_conf_mean": 0.5838066904094272,
+   "conf_rpi_total": 7.589486975322554
   },
   "Typical": {
    "osu_strength": 4.0742115654763404,
    "G_conf": 13,
-   "rpi_conf_mean": 0.5799888267900237,
-   "conf_rpi_total": 7.539854748270308
+   "rpi_conf_mean": 0.5799894686792602,
+   "conf_rpi_total": 7.539863092830382
   },
   "Down": {
    "osu_strength": 3.906378401962314,
    "G_conf": 13,
-   "rpi_conf_mean": 0.5725024594694913,
-   "conf_rpi_total": 7.442531973103387
+   "rpi_conf_mean": 0.572503101358728,
+   "conf_rpi_total": 7.442540317663464
   }
  },
  "default_slots": 6,
