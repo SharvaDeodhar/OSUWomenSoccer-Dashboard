@@ -23,7 +23,6 @@ D005,2026,Karen Angell,Athletics Communications,https://aueagles.com/sports/wome
 D005,2026,Izaiah Aragon,Athletic Trainer,https://aueagles.com/sports/womens-soccer/roster/2026
 D005,2026,Dr. Sydnee Collins,Mental Well-Being and Performance,https://aueagles.com/sports/womens-soccer/roster/2026
 D005,2026,Cassie Kosiba,Sport Administrator,https://aueagles.com/sports/womens-soccer/roster/2026
-D005,2026,Summer Matlack,Academic Advisor,https://aueagles.com/sports/womens-soccer/roster/2026
 D005,2026,Stephanie Mull,Sports Dietician,https://aueagles.com/sports/womens-soccer/roster/2026
 D005,2026,Stephanie Varin,Strength & Conditioning Coach,https://aueagles.com/sports/womens-soccer/roster/2026
 D006,2026,Aimee Haywood,Head Coach,https://appstatesports.com/sports/womens-soccer/roster/2026
@@ -167,6 +166,7 @@ D032,2026,Stephanie Tighe,"Athletic Trainer Women's Soccer, Track & Field - Spri
 D033,2026,Ryan Louis,Head Coach,https://gogriffs.com/sports/womens-soccer/roster/2026
 D033,2026,Taylor DiMarco,Assistant Coach,https://gogriffs.com/sports/womens-soccer/roster/2026
 D033,2026,Alana Rossi,Assistant Coach,https://gogriffs.com/sports/womens-soccer/roster/2026
+D033,2026,Kara Haboian,"Assistant Athletic Trainer (Women's Soccer, Swimming & Diving, Acro & Tumbling)",https://gogriffs.com/sports/womens-soccer/roster/2026
 D035,2026,James DeCosemo,Head Coach,https://cmuchippewas.com/sports/womens-soccer/roster/2026
 D035,2026,Keyton Wheelock,Assistant Coach,https://cmuchippewas.com/sports/womens-soccer/roster/2026
 D035,2026,Jenna Smith,Assistant Coach,https://cmuchippewas.com/sports/womens-soccer/roster/2026
@@ -463,12 +463,12 @@ D081,2026,Chris Cissell,Head Coach,https://gculopes.com/sports/womens-soccer/ros
 D081,2026,Blake Reynolds,Associate Head Coach,https://gculopes.com/sports/womens-soccer/roster/2026
 D081,2026,Brad Leonard,Assistant Coach,https://gculopes.com/sports/womens-soccer/roster/2026
 D081,2026,Hannah Donelan,Sports Performance Coach,https://gculopes.com/sports/womens-soccer/roster/2026
-D083,2026,Chris Hamblin,The Branca Family Head Coach for Harvard Women's Soccer,https://gocrimson.com/sports/womens-soccer/roster/2026
-D083,2026,Mike Calise,Associate Head Coach/Recruiting Coordinator,https://gocrimson.com/sports/womens-soccer/roster/2026
-D083,2026,Mark McDevitt,Assistant Coach/Recruiting Coordinator,https://gocrimson.com/sports/womens-soccer/roster/2026
-D083,2026,Nicole Rodriguez,Soccer Operations Coordinator - Sports Science,https://gocrimson.com/sports/womens-soccer/roster/2026
-D083,2026,Kimberly Bingham,Goalkeeper Coach,https://gocrimson.com/sports/womens-soccer/roster/2026
-D083,2026,"Jade Evink, MS, LAT, ATC","Athletic Trainer Women's Rugby, Women's Swimming & Diving",https://gocrimson.com/sports/womens-soccer/roster/2026
+D083,2026,Chris Hamblin,The Branca Family Head Coach for Harvard Women's Soccer,https://gocrimson.com/sports/womens-soccer/roster/2026?view=2
+D083,2026,Mike Calise,Associate Head Coach/Recruiting Coordinator,https://gocrimson.com/sports/womens-soccer/roster/2026?view=2
+D083,2026,Mark McDevitt,Assistant Coach/Recruiting Coordinator,https://gocrimson.com/sports/womens-soccer/roster/2026?view=2
+D083,2026,Nicole Rodriguez,Soccer Operations Coordinator - Sports Science,https://gocrimson.com/sports/womens-soccer/roster/2026?view=2
+D083,2026,Kimberly Bingham,Goalkeeper Coach,https://gocrimson.com/sports/womens-soccer/roster/2026?view=2
+D083,2026,"Jade Evink, MS, LAT, ATC","Athletic Trainer Women's Rugby, Women's Swimming & Diving",https://gocrimson.com/sports/womens-soccer/roster/2026?view=2
 D084,2026,Aaron McGuiness,Head Coach,https://highpointpanthers.com/sports/womens-soccer/roster/2026
 D084,2026,Christina Wakefield,Assistant Coach,https://highpointpanthers.com/sports/womens-soccer/roster/2026
 D084,2026,Emily McGrath,Assistant Coach,https://highpointpanthers.com/sports/womens-soccer/roster/2026
@@ -1455,6 +1455,8 @@ D274,2026,Maddie Dobyns,Goalkeeper Coach,https://kcroos.com/sports/womens-soccer
 D274,2026,"Eden Kingery, MS, LAT, ATC",Assistant Athletic Trainer (WSOC),https://kcroos.com/sports/womens-soccer/roster/2026
 D274,2026,Jason Belz,Sports Performance - Men's and Women's Soccer,https://kcroos.com/sports/womens-soccer/roster/2026
 D274,2026,Tyler Hill,"Athletic Communications GA (WSOC, WBB, SB)",https://kcroos.com/sports/womens-soccer/roster/2026
+D275,2026,Stuart Gore,Head Coach,https://gogriz.com/sports/womens-soccer/roster/2026
+D275,2026,J. Landham,Associate Head Coach,https://gogriz.com/sports/womens-soccer/roster/2026
 D275,2026,Amanda Attanasi,Assistant Coach,https://gogriz.com/sports/womens-soccer/roster/2026
 D275,2026,Mitch Mussell,Assistant Director of Athletic Performance,https://gogriz.com/sports/womens-soccer/roster/2026
 D275,2026,Haley Lowe,"Assistant Athletic Trainer (SOC, WTEN)",https://gogriz.com/sports/womens-soccer/roster/2026
@@ -1583,7 +1585,6 @@ D294,2026,Riley Unruh,Manager,https://goducks.com/sports/womens-soccer/roster/20
 D294,2026,Jordan Tapper,Manager,https://goducks.com/sports/womens-soccer/roster/2026
 D294,2026,Max Meckoll,Manager,https://goducks.com/sports/womens-soccer/roster/2026
 D294,2026,Rebel Joyner,Director of Pawperations,https://goducks.com/sports/womens-soccer/roster/2026
-D295,2026,Dr. Krissy Turner,Douglas N. Brush Head Coach,https://pennathletics.com/sports/womens-soccer/roster/2026
 D295,2026,Seve Hirst,Assistant Coach,https://pennathletics.com/sports/womens-soccer/roster/2026
 D295,2026,Kamryn Stablein,Assistant Coach,https://pennathletics.com/sports/womens-soccer/roster/2026
 D295,2026,Joshua LaRosa,Primary Sport Administrator/Senior Associate AD,https://pennathletics.com/sports/womens-soccer/roster/2026

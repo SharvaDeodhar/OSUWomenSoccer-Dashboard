@@ -1,13 +1,13 @@
 {
  "model": "score ratings v2",
  "weights": {
-  "rating_last": 0.8037359884150567,
-  "rating_2_ago": 0.3574436740109638,
-  "conf_rating_last": 0.3450492993201531,
-  "continuity_starts": 0.5447538978461014,
-  "continuity_goals": 0.6403221732786655,
-  "home_edge_h": 0.3551716952636122,
-  "tie_band_c": 0.6608547338895265
+  "rating_last": 0.803736008502629,
+  "rating_2_ago": 0.3574433517532963,
+  "conf_rating_last": 0.3450489710184977,
+  "continuity_starts": 0.5447430483491051,
+  "continuity_goals": 0.640327756115674,
+  "home_edge_h": 0.3551715271920045,
+  "tie_band_c": 0.6608547815458056
  },
  "drift_sd": 0.75,
  "rank_sd": 6.0,
@@ -15,22 +15,22 @@
  "goal_cap": 3,
  "scenarios": {
   "Base": {
-   "osu_strength": 4.162078998286911,
+   "osu_strength": 4.162074702788851,
    "G_conf": 13,
-   "rpi_conf_mean": 0.5838066829671791,
-   "conf_rpi_total": 7.589486878573328
+   "rpi_conf_mean": 0.5838421090037398,
+   "conf_rpi_total": 7.589947417048617
   },
   "Typical": {
-   "osu_strength": 4.0742166142161915,
+   "osu_strength": 4.0742115654763404,
    "G_conf": 13,
-   "rpi_conf_mean": 0.5799894612370121,
-   "conf_rpi_total": 7.539862996081157
+   "rpi_conf_mean": 0.5800549291681171,
+   "conf_rpi_total": 7.540714079185522
   },
   "Down": {
-   "osu_strength": 3.906384766234884,
+   "osu_strength": 3.906378401962314,
    "G_conf": 13,
-   "rpi_conf_mean": 0.5725030939164797,
-   "conf_rpi_total": 7.4425402209142355
+   "rpi_conf_mean": 0.5725403335494755,
+   "conf_rpi_total": 7.443024336143182
   }
  },
  "default_slots": 6,
