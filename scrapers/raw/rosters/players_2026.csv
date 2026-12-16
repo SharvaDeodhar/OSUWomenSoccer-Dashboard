@@ -1989,7 +1989,6 @@ D070,2026,Omotara Junaid,50,MF,So.,"Jacksonville, Fla.",Tabor Academy,,So,False,
 D070,2026,Ryder Ajeto,99,F,Fr.,"Las Vegas, Nev.",,,Fr,False,https://seminoles.com/sports/womens-soccer/roster/2026,nextgen
 D070,2026,Brian Pensky,,,,,,,,False,https://seminoles.com/sports/womens-soccer/roster/2026,nextgen
 D070,2026,Micah Bledsoe,,,,,,,,False,https://seminoles.com/sports/womens-soccer/roster/2026,nextgen
-D070,2026,Tyrone Marshall,,,,,,,,False,https://seminoles.com/sports/womens-soccer/roster/2026,nextgen
 D070,2026,Alex Thompson,,,,,,,,False,https://seminoles.com/sports/womens-soccer/roster/2026,nextgen
 D070,2026,Ryan Poché,,,,,,,,False,https://seminoles.com/sports/womens-soccer/roster/2026,nextgen
 D070,2026,Adam Godwin,,,,,,,,False,https://seminoles.com/sports/womens-soccer/roster/2026,nextgen
@@ -2001,31 +2000,39 @@ D070,2026,Lauren Day,,,,,,,,False,https://seminoles.com/sports/womens-soccer/ros
 D070,2026,Charlie Healy,,,,,,,,False,https://seminoles.com/sports/womens-soccer/roster/2026,nextgen
 D070,2026,Bryan Richey,,,,,,,,False,https://seminoles.com/sports/womens-soccer/roster/2026,nextgen
 D070,2026,Ben Zierden,,,,,,,,False,https://seminoles.com/sports/womens-soccer/roster/2026,nextgen
-D071,2026,Sophia Mays,0,Goalkeeper GK,Sr.,"Bethesda, Md.",Walt Whitman,,Sr,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,classic
-D071,2026,Addison Green,1,Goalkeeper GK,Jr.,"Newmarket, Ontario",Sacred Heart Catholic,,Jr,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,classic
-D071,2026,Claudia Papenfuss,2,Forward F,Fr.,"Naples, Fla.",Community School of Naples,,Fr,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,classic
-D071,2026,Abby McCauley,4,Forward F,Fr.,"Natick, Mass.",Natick,,Fr,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,classic
-D071,2026,Annie Maguire,5,Midfielder MF,Jr.,"Katonah, N.Y.",Somers,,Jr,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,classic
-D071,2026,Renata Mercedes,6,Midfielder MF,So.,"Santo Domingo, D.R.",The Taft School (CT),,So,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,classic
-D071,2026,Lina Müller,7,Forward F,Gr.,"Schriesheim, Germany",Kurpfalz Gymnasium (Presbyterian),,Gr,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,classic
-D071,2026,Allison Gardner,8,Forward F,Jr.,"Dunn Loring, Va.",George C. Marshall,,Jr,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,classic
-D071,2026,Julia Acosta,10,Forward F,Jr.,"Riverside, Conn.",Greenwich,,Jr,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,classic
-D071,2026,Liv Johnsen,11,Midfielder/Forward MF/F,So.,"Croton-on-Hudson, N.Y.",Hendrick Hudson (Buffalo),,So,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,classic
-D071,2026,Salma Simonin,12,Midfielder MF,Sr.,"Manchester, England",Loreto (Baylor),,Sr,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,classic
-D071,2026,Lena Johnsen,13,Midfielder MF,Sr.,"Croton-on-Hudson, N.Y.",Hendrick Hudson,,Sr,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,classic
-D071,2026,Lindsay Probst,14,Defender D,Jr.,"Towaco, N.J.",Immaculate Heart Academy,,Jr,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,classic
-D071,2026,Sophia Banzon,15,Midfielder MF,Fr.,"Fort Mill, S.C.",Nation Ford,,Fr,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,classic
-D071,2026,Edit Mare,16,Defender D,Fr.,"Helsinki, Finland",Mäkelänrinne Sport,,Fr,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,classic
-D071,2026,Rubie Deaville,17,Midfielder MF,So.,"Sandbach, England",Everton (Michigan),,So,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,classic
-D071,2026,Sarah Quinn,18,Midfielder MF,So.,"Leicestershire, England",Lutterworth,,So,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,classic
-D071,2026,Ava Giudice,19,Midfielder MF,Sr.,"Katonah, N.Y.",Somers,,Sr,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,classic
-D071,2026,Mackenzie Reid,20,Defender D,Jr.,"Monroe, Conn.",Trumbull,,Jr,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,classic
-D071,2026,Kit Ovsievsky,22,Defender D,So.,"Cary, N.C.",Cary Academy,,So,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,classic
-D071,2026,Baylee Canet,23,Midfielder MF,Jr.,"Holbrook, N.Y.",Sachem North,,Jr,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,classic
-D071,2026,Piper Hasbrook,25,Defender D,Sr.,"Wilmette, Ill.",New Trier Township,,Sr,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,classic
-D071,2026,Lucy Rios,27,Defender D,So.,"San Francisco, Calif.",Sacred Heart Cathedral Prep,,So,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,classic
-D071,2026,Charli Andreen Wermelin,28,Goalkeeper GK,Fr.,"Stockholm, Sweden",Solna Gymnasium,,Fr,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,classic
-D071,2026,Riley Carroll,33,Forward F,Sr.,"Glastonbury, Conn.",Glastonbury,,Sr,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,classic
+D071,2026,Sophia Mays,0,GK,Sr.,"Bethesda, Md.",Walt Whitman,,Sr,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,nextgen
+D071,2026,Addison Green,1,GK,Jr.,"Newmarket, Ontario",Sacred Heart Catholic,,Jr,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,nextgen
+D071,2026,Claudia Papenfuss,2,F,Fr.,"Naples, Fla.",Community School of Naples,,Fr,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,nextgen
+D071,2026,Abby McCauley,4,F,Fr.,"Natick, Mass.",Natick,,Fr,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,nextgen
+D071,2026,Annie Maguire,5,MF,Jr.,"Katonah, N.Y.",Somers,,Jr,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,nextgen
+D071,2026,Renata Mercedes,6,MF,So.,"Santo Domingo, D.R.",The Taft School (CT),,So,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,nextgen
+D071,2026,Lina Müller,7,F,Gr.,"Schriesheim, Germany",Kurpfalz Gymnasium (Presbyterian),,Gr,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,nextgen
+D071,2026,Allison Gardner,8,F,Jr.,"Dunn Loring, Va.",George C. Marshall,,Jr,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,nextgen
+D071,2026,Julia Acosta,10,F,Jr.,"Riverside, Conn.",Greenwich,,Jr,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,nextgen
+D071,2026,Liv Johnsen,11,MF/F,So.,"Croton-on-Hudson, N.Y.",Hendrick Hudson (Buffalo),,So,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,nextgen
+D071,2026,Salma Simonin,12,MF,Sr.,"Manchester, England",Loreto (Baylor),,Sr,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,nextgen
+D071,2026,Lena Johnsen,13,MF,Sr.,"Croton-on-Hudson, N.Y.",Hendrick Hudson,,Sr,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,nextgen
+D071,2026,Lindsay Probst,14,D,Jr.,"Towaco, N.J.",Immaculate Heart Academy,,Jr,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,nextgen
+D071,2026,Sophia Banzon,15,MF,Fr.,"Fort Mill, S.C.",Nation Ford,,Fr,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,nextgen
+D071,2026,Edit Mare,16,D,Fr.,"Helsinki, Finland",Mäkelänrinne Sport,,Fr,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,nextgen
+D071,2026,Rubie Deaville,17,MF,So.,"Sandbach, England",Everton (Michigan),,So,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,nextgen
+D071,2026,Sarah Quinn,18,MF,So.,"Leicestershire, England",Lutterworth,,So,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,nextgen
+D071,2026,Ava Giudice,19,MF,Sr.,"Katonah, N.Y.",Somers,,Sr,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,nextgen
+D071,2026,Mackenzie Reid,20,D,Jr.,"Monroe, Conn.",Trumbull,,Jr,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,nextgen
+D071,2026,Kit Ovsievsky,22,D,So.,"Cary, N.C.",Cary Academy,,So,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,nextgen
+D071,2026,Baylee Canet,23,MF,Jr.,"Holbrook, N.Y.",Sachem North,,Jr,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,nextgen
+D071,2026,Piper Hasbrook,25,D,Sr.,"Wilmette, Ill.",New Trier Township,,Sr,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,nextgen
+D071,2026,Lucy Rios,27,D,So.,"San Francisco, Calif.",Sacred Heart Cathedral Prep,,So,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,nextgen
+D071,2026,Charli Andreen Wermelin,28,GK,Fr.,"Stockholm, Sweden",Solna Gymnasium,,Fr,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,nextgen
+D071,2026,Riley Carroll,33,F,Sr.,"Glastonbury, Conn.",Glastonbury,,Sr,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,nextgen
+D071,2026,Magnus Nilerud,,,,,,,,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,nextgen
+D071,2026,Shannon Colligan,,,,,,,,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,nextgen
+D071,2026,David Flower,,,,,,,,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,nextgen
+D071,2026,Tom Newell,,,,,,,,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,nextgen
+D071,2026,Joshua Greer,,,,,,,,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,nextgen
+D071,2026,Diego Martinez Reyes,,,,,,,,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,nextgen
+D071,2026,Eva Fiala,,,,,,,,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,nextgen
+D071,2026,Julian Howell,,,,,,,,False,https://fordhamsports.com/sports/womens-soccer/roster/2026,nextgen
 D072,2026,Kylie Brookfield,0,GK,So.,"Highlands Ranch, Colo.",Mountain Vista H.S.,George Mason,So,False,https://furmanpaladins.com/sports/womens-soccer/roster/2026,classic
 D072,2026,Emmy Rikard,00,GK,Fr.,"Greenville, S.C.",Eastside H.S.,,Fr,False,https://furmanpaladins.com/sports/womens-soccer/roster/2026,classic
 D072,2026,Reese DeJong,1,GK,Jr.,"Huntersville, N.C.",Cox Mill H.S.,,Jr,False,https://furmanpaladins.com/sports/womens-soccer/roster/2026,classic
@@ -4002,7 +4009,7 @@ D140,2026,Jade Bordeleau,13,F,Sr.,"Terrabonne, Quebec, Canada",Quebec REX,,Sr,Fa
 D140,2026,Madie Miller,14,F,Jr.,"Falls Church, Va.",Virginia Development Academy,,Jr,False,https://gopack.com/sports/womens-soccer/roster/2026,nextgen
 D140,2026,Daisy Duda,15,F,So.,"Mountain Lakes, N.J.",Players Development Academy,,So,False,https://gopack.com/sports/womens-soccer/roster/2026,nextgen
 D140,2026,Emily Wong,17,M,So.,"Coquitlam, British Columbia, Canada",Whitecaps Girls Elite REX,,So,False,https://gopack.com/sports/womens-soccer/roster/2026,nextgen
-D140,2026,Amor Leigh Martin Esteban,18,GK,Fr.,"Motril, Spain",Málaga CF,,Fr,False,https://gopack.com/sports/womens-soccer/roster/2026,nextgen
+D140,2026,Amor Leigh Martín Esteban,18,GK,Fr.,"Motril, Spain",Málaga CF,,Fr,False,https://gopack.com/sports/womens-soccer/roster/2026,nextgen
 D140,2026,Chloe Stanley,19,D,So.,"Nakina, N.C.",Wilmington Hammerheads FC,,So,False,https://gopack.com/sports/womens-soccer/roster/2026,nextgen
 D140,2026,Mary Frances Symmes,21,M,Sr.,"Gulfport, Miss.",Alabama FC,,Sr,False,https://gopack.com/sports/womens-soccer/roster/2026,nextgen
 D140,2026,Mackenzie Harris,22,D,Fr.,"St. Louis, Mo.",St. Louis Scott Gallagher SC,,Fr,False,https://gopack.com/sports/womens-soccer/roster/2026,nextgen
@@ -8207,35 +8214,41 @@ D299,2026,"Karen Hensley, MS, RD, CSSD",,,,,,,,False,https://richmondspiders.com
 D299,2026,Bruce Matthews,,,,,,,,False,https://richmondspiders.com/sports/womens-soccer/roster/2026,nextgen
 D299,2026,R.D. Montgomery,,,,,,,,False,https://richmondspiders.com/sports/womens-soccer/roster/2026,nextgen
 D299,2026,Stephen Butler,,,,,,,,False,https://richmondspiders.com/sports/womens-soccer/roster/2026,nextgen
-D300,2026,Ilise Medrano,00,Goalkeeper Goalkeeper,Sr.,"La Habra, CA",La Habra HS,,Sr,False,https://usdtoreros.com/sports/womens-soccer/roster/2026,classic
-D300,2026,Sophia Smelich,1,Goalkeeper Goalkeeper,Fr.,"Redondo Beach, CA",Redondo Union HS,,Fr,False,https://usdtoreros.com/sports/womens-soccer/roster/2026,classic
-D300,2026,Marissa Morales,2,Forward Forward,Jr.,"Gilbert, AZ",Arete Preparatory School,,Jr,False,https://usdtoreros.com/sports/womens-soccer/roster/2026,classic
-D300,2026,Emma Elias,3,Midfielder Midfielder,Sr.,"San Diego, CA",Mater Dei Catholic HS,,Sr,False,https://usdtoreros.com/sports/womens-soccer/roster/2026,classic
-D300,2026,Clara Geuzaine,4,Defender Defender,R-So.,"Highlands Ranch, CO",Rock Canyon HS,,So,True,https://usdtoreros.com/sports/womens-soccer/roster/2026,classic
-D300,2026,Kate Sealy,5,Defender Defender,Sr.,"San Diego, CA",Westview HS,,Sr,False,https://usdtoreros.com/sports/womens-soccer/roster/2026,classic
-D300,2026,Ella Callanan,6,Defender Defender,Jr.,"Portland, OR",Franklin HS,,Jr,False,https://usdtoreros.com/sports/womens-soccer/roster/2026,classic
-D300,2026,Lily Johnson,7,Forward Forward,Fr.,"Murrieta, CA",Murrieta Valley High School,,Fr,False,https://usdtoreros.com/sports/womens-soccer/roster/2026,classic
-D300,2026,Hannah Faklaris,8,Defender Defender,R-So.,"Atlanta, GA",Marist School,,So,True,https://usdtoreros.com/sports/womens-soccer/roster/2026,classic
-D300,2026,Hailey Vermilyea,9,Midfielder Midfielder,So.,"Poway, CA",Poway HS,,So,False,https://usdtoreros.com/sports/womens-soccer/roster/2026,classic
-D300,2026,Daniella Guerrero,10,Midfielder Midfielder,R-Sr.,"Lakeland, FL",McKeel Academy of Technology,,Sr,True,https://usdtoreros.com/sports/womens-soccer/roster/2026,classic
-D300,2026,Cameron Welch,11,Defender Defender,Fr.,"Carlsbad, CA",San Marcos HS,,Fr,False,https://usdtoreros.com/sports/womens-soccer/roster/2026,classic
-D300,2026,Maquena O'Callaghan,12,Midfielder Midfielder,Sr.,"Escondido, CA",San Pasqual HS,Auburn,Sr,False,https://usdtoreros.com/sports/womens-soccer/roster/2026,classic
-D300,2026,Brianna Nesser,13,Midfielder Midfielder,R-So.,"Riverside, CA",Martin Luther King Jr. HS,,So,True,https://usdtoreros.com/sports/womens-soccer/roster/2026,classic
-D300,2026,Abby Haley,14,Forward Forward,R-Fr.,"Mission Viejo, CA",Capistrano Valley HS,,Fr,True,https://usdtoreros.com/sports/womens-soccer/roster/2026,classic
-D300,2026,Madeline Roder,15,Defender Defender,Fr.,"Walnut Creek, CA",Carondelet HS,,Fr,False,https://usdtoreros.com/sports/womens-soccer/roster/2026,classic
-D300,2026,Kaylee Smith,16,Midfielder Midfielder,R-So.,"San Diego, CA",Francis Parker School,Santa Clara,So,True,https://usdtoreros.com/sports/womens-soccer/roster/2026,classic
-D300,2026,Mia Teran,18,Midfielder Midfielder,Fr.,"Temecula, CA",St. Jeanne de Lestonnac,,Fr,False,https://usdtoreros.com/sports/womens-soccer/roster/2026,classic
-D300,2026,Ruby Shoots,20,Defender Defender,Sr.,"Crofton, MD",Crofton HS,,Sr,False,https://usdtoreros.com/sports/womens-soccer/roster/2026,classic
-D300,2026,Gianna Melton,21,Midfielder Midfielder,R-Fr.,"San Clemente, CA",San Clemente HS,,Fr,True,https://usdtoreros.com/sports/womens-soccer/roster/2026,classic
-D300,2026,Macy Ratermann,22,Midfielder Midfielder,So.,"San Diego, CA",Westview HS,,So,False,https://usdtoreros.com/sports/womens-soccer/roster/2026,classic
-D300,2026,Elise Miller,23,Forward Forward,R-Fr.,"Gig Harbor, WA",Gig Harbor HS,,Fr,True,https://usdtoreros.com/sports/womens-soccer/roster/2026,classic
-D300,2026,Chloe Walls,24,Goalkeeper Goalkeeper,R-So.,"Chula Vista, CA",Francis Parker School,,So,True,https://usdtoreros.com/sports/womens-soccer/roster/2026,classic
-D300,2026,Paige Bickley,25,Defender Defender,R-Fr.,"Carlsbad, CA",Santa Fe Christian,,Fr,True,https://usdtoreros.com/sports/womens-soccer/roster/2026,classic
-D300,2026,Tamia Graham,27,Forward Forward,Sr.,"Dublin, Ohio",Dublin Scioto HS,,Sr,False,https://usdtoreros.com/sports/womens-soccer/roster/2026,classic
-D300,2026,Jonnie Quiroz,28,Midfielder Midfielder,Fr.,"Agoura Hills, CA",Oaks Christian HS,,Fr,False,https://usdtoreros.com/sports/womens-soccer/roster/2026,classic
-D300,2026,Veronica Osejo,32,Forward Forward,Fr.,"Benicia, CA",Benicia HS,,Fr,False,https://usdtoreros.com/sports/womens-soccer/roster/2026,classic
-D300,2026,Makenna Liebman,33,Midfielder Midfielder,R-Fr.,"Scottsdale, AZ",Notre Dame Prep,,Fr,True,https://usdtoreros.com/sports/womens-soccer/roster/2026,classic
-D300,2026,Amanda Anders,77,Forward Forward,So.,"San Marcos, CA",Mission Hills HS,,So,False,https://usdtoreros.com/sports/womens-soccer/roster/2026,classic
+D300,2026,Ilise Medrano,00,Goalkeeper,Sr.,"La Habra, CA",La Habra HS,,Sr,False,https://usdtoreros.com/sports/womens-soccer/roster/2026,nextgen
+D300,2026,Sophia Smelich,1,Goalkeeper,Fr.,"Redondo Beach, CA",Redondo Union HS,,Fr,False,https://usdtoreros.com/sports/womens-soccer/roster/2026,nextgen
+D300,2026,Marissa Morales,2,Forward,Jr.,"Gilbert, AZ",Arete Preparatory School,,Jr,False,https://usdtoreros.com/sports/womens-soccer/roster/2026,nextgen
+D300,2026,Emma Elias,3,Midfielder,Sr.,"San Diego, CA",Mater Dei Catholic HS,,Sr,False,https://usdtoreros.com/sports/womens-soccer/roster/2026,nextgen
+D300,2026,Clara Geuzaine,4,Defender,R-So.,"Highlands Ranch, CO",Rock Canyon HS,,So,True,https://usdtoreros.com/sports/womens-soccer/roster/2026,nextgen
+D300,2026,Kate Sealy,5,Defender,Sr.,"San Diego, CA",Westview HS,,Sr,False,https://usdtoreros.com/sports/womens-soccer/roster/2026,nextgen
+D300,2026,Ella Callanan,6,Defender,Jr.,"Portland, OR",Franklin HS,,Jr,False,https://usdtoreros.com/sports/womens-soccer/roster/2026,nextgen
+D300,2026,Lily Johnson,7,Forward,Fr.,"Murrieta, CA",Murrieta Valley High School,,Fr,False,https://usdtoreros.com/sports/womens-soccer/roster/2026,nextgen
+D300,2026,Hannah Faklaris,8,Defender,R-So.,"Atlanta, GA",Marist School,,So,True,https://usdtoreros.com/sports/womens-soccer/roster/2026,nextgen
+D300,2026,Hailey Vermilyea,9,Midfielder,So.,"Poway, CA",Poway HS,,So,False,https://usdtoreros.com/sports/womens-soccer/roster/2026,nextgen
+D300,2026,Daniella Guerrero,10,Midfielder,R-Sr.,"Lakeland, FL",McKeel Academy of Technology,,Sr,True,https://usdtoreros.com/sports/womens-soccer/roster/2026,nextgen
+D300,2026,Cameron Welch,11,Defender,Fr.,"Carlsbad, CA",San Marcos HS,,Fr,False,https://usdtoreros.com/sports/womens-soccer/roster/2026,nextgen
+D300,2026,Maquena O'Callaghan,12,Midfielder,Sr.,"Escondido, CA",San Pasqual HS,Previous School: Auburn,Sr,False,https://usdtoreros.com/sports/womens-soccer/roster/2026,nextgen
+D300,2026,Brianna Nesser,13,Midfielder,R-So.,"Riverside, CA",Martin Luther King Jr. HS,,So,True,https://usdtoreros.com/sports/womens-soccer/roster/2026,nextgen
+D300,2026,Abby Haley,14,Forward,R-Fr.,"Mission Viejo, CA",Capistrano Valley HS,,Fr,True,https://usdtoreros.com/sports/womens-soccer/roster/2026,nextgen
+D300,2026,Madeline Roder,15,Defender,Fr.,"Walnut Creek, CA",Carondelet HS,,Fr,False,https://usdtoreros.com/sports/womens-soccer/roster/2026,nextgen
+D300,2026,Kaylee Smith,16,Midfielder,R-So.,"San Diego, CA",Francis Parker School,Previous School: Santa Clara,So,True,https://usdtoreros.com/sports/womens-soccer/roster/2026,nextgen
+D300,2026,Mia Teran,18,Midfielder,Fr.,"Temecula, CA",St. Jeanne de Lestonnac,,Fr,False,https://usdtoreros.com/sports/womens-soccer/roster/2026,nextgen
+D300,2026,Ruby Shoots,20,Defender,Sr.,"Crofton, MD",Crofton HS,,Sr,False,https://usdtoreros.com/sports/womens-soccer/roster/2026,nextgen
+D300,2026,Gianna Melton,21,Midfielder,R-Fr.,"San Clemente, CA",San Clemente HS,,Fr,True,https://usdtoreros.com/sports/womens-soccer/roster/2026,nextgen
+D300,2026,Macy Ratermann,22,Midfielder,So.,"San Diego, CA",Westview HS,,So,False,https://usdtoreros.com/sports/womens-soccer/roster/2026,nextgen
+D300,2026,Elise Miller,23,Forward,R-Fr.,"Gig Harbor, WA",Gig Harbor HS,,Fr,True,https://usdtoreros.com/sports/womens-soccer/roster/2026,nextgen
+D300,2026,Chloe Walls,24,Goalkeeper,R-So.,"Chula Vista, CA",Francis Parker School,,So,True,https://usdtoreros.com/sports/womens-soccer/roster/2026,nextgen
+D300,2026,Paige Bickley,25,Defender,R-Fr.,"Carlsbad, CA",Santa Fe Christian,,Fr,True,https://usdtoreros.com/sports/womens-soccer/roster/2026,nextgen
+D300,2026,Tamia Graham,27,Forward,Sr.,"Dublin, Ohio",Dublin Scioto HS,,Sr,False,https://usdtoreros.com/sports/womens-soccer/roster/2026,nextgen
+D300,2026,Jonnie Quiroz,28,Midfielder,Fr.,"Agoura Hills, CA",Oaks Christian HS,,Fr,False,https://usdtoreros.com/sports/womens-soccer/roster/2026,nextgen
+D300,2026,Veronica Osejo,32,Forward,Fr.,"Benicia, CA",Benicia HS,,Fr,False,https://usdtoreros.com/sports/womens-soccer/roster/2026,nextgen
+D300,2026,Makenna Liebman,33,Midfielder,R-Fr.,"Scottsdale, AZ",Notre Dame Prep,,Fr,True,https://usdtoreros.com/sports/womens-soccer/roster/2026,nextgen
+D300,2026,Amanda Anders,77,Forward,So.,"San Marcos, CA",Mission Hills HS,,So,False,https://usdtoreros.com/sports/womens-soccer/roster/2026,nextgen
+D300,2026,Greg LaPorte,,,,,,,,False,https://usdtoreros.com/sports/womens-soccer/roster/2026,nextgen
+D300,2026,Jackie Altschuld,,,,,,,,False,https://usdtoreros.com/sports/womens-soccer/roster/2026,nextgen
+D300,2026,Katie Ritchie,,,,,,,,False,https://usdtoreros.com/sports/womens-soccer/roster/2026,nextgen
+D300,2026,Nick Boyer,,,,,,,,False,https://usdtoreros.com/sports/womens-soccer/roster/2026,nextgen
+D300,2026,Joel Favor,,,,,,,,False,https://usdtoreros.com/sports/womens-soccer/roster/2026,nextgen
+D300,2026,Chelsea Clarke,,,,,,,,False,https://usdtoreros.com/sports/womens-soccer/roster/2026,nextgen
 D301,2026,Hailey Patlan,1,GK,Jr.,"Milwaukie, Ore.",,,Jr,False,https://usfdons.com/sports/womens-soccer/roster/2026,nextgen
 D301,2026,Kamryn Kaleiohi,2,D,Jr.,"Honolulu, Hawaii",Kamehameha School,,Jr,False,https://usfdons.com/sports/womens-soccer/roster/2026,nextgen
 D301,2026,Eve Barry,3,F,Gr.,"New Plymouth, New Zealand",New Plymouth Girls HS,,Gr,False,https://usfdons.com/sports/womens-soccer/roster/2026,nextgen
