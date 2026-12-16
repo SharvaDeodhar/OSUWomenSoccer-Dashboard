@@ -2658,6 +2658,7 @@ D094,2026,Morgan Duke,33,D,R-So.,"Salem, Ore.",West Salem,Previous School: Nevad
 D094,2026,Matt Kagan,,,,,,,,False,https://cyclones.com/sports/womens-soccer/roster/2026,nextgen
 D094,2026,Josh Davis,,,,,,,,False,https://cyclones.com/sports/womens-soccer/roster/2026,nextgen
 D094,2026,Carly McCrumb,,,,,,,,False,https://cyclones.com/sports/womens-soccer/roster/2026,nextgen
+D094,2026,Neal Ozmun,,,,,,,,False,https://cyclones.com/sports/womens-soccer/roster/2026,nextgen
 D094,2026,Tyler Patterson,,,,,,,,False,https://cyclones.com/sports/womens-soccer/roster/2026,nextgen
 D094,2026,Jamie Cranfill,,,,,,,,False,https://cyclones.com/sports/womens-soccer/roster/2026,nextgen
 D094,2026,Bryan Connor,,,,,,,,False,https://cyclones.com/sports/womens-soccer/roster/2026,nextgen
@@ -4711,7 +4712,7 @@ D168,2026,Madison Sievering,7,Forward F,Sr.,"Cincinnati, Ohio",Summit Country Da
 D168,2026,Eily Duffy,8,Defender D,So.,"Fitchburg, Wis.",Verona Area,,So,False,https://rmucolonials.com/sports/womens-soccer/roster/2026,classic
 D168,2026,Alayna Williams,9,Forward F,So.,"Latrobe, Pa.",Derry Area,,So,False,https://rmucolonials.com/sports/womens-soccer/roster/2026,classic
 D168,2026,Ava Trethewey,10,Midfielder / Forward / Captain MF/F,Sr.,"Charleston, W.Va.",George Washington,Marshall,Sr,False,https://rmucolonials.com/sports/womens-soccer/roster/2026,classic
-D168,2026,Alyssa Mella,11,Midfielder / Forward MF/F,Jr.,"Oakville, Ontario",Thomas A. Blakelock,Ball State / Saint Francis,Jr,False,https://rmucolonials.com/sports/womens-soccer/roster/2026,classic
+D168,2026,Alyssa Mella,11,Midfielder / Defender MF/D,Jr.,"Oakville, Ontario",Thomas A. Blakelock,Ball State / Saint Francis,Jr,False,https://rmucolonials.com/sports/womens-soccer/roster/2026,classic
 D168,2026,Ivy Chaskelson,12,Defender D,So.,"Wayne, Pa.",Radnor,,So,False,https://rmucolonials.com/sports/womens-soccer/roster/2026,classic
 D168,2026,Rosie Fontecchio,13,Midfielder MF,R-So.,"North Ridgeville, Ohio",North Ridgeville,Longwood,So,True,https://rmucolonials.com/sports/womens-soccer/roster/2026,classic
 D168,2026,Rosalie Bandura,14,Midfielder MF,Jr.,"Buffalo, N.Y.",Mount Mercy Academy,Mercyhurst,Jr,False,https://rmucolonials.com/sports/womens-soccer/roster/2026,classic
@@ -5514,32 +5515,41 @@ D199,2026,Katie Farr,31,B/F,Sr.,"Durham, Conn.",Coginchaug Regional,,Sr,False,ht
 D199,2026,Madison Oglesby,32,B,So.,"Ashland, Mass.",Worcester Academy,,So,False,https://stonehillskyhawks.com/sports/womens-soccer/roster/2026,classic
 D199,2026,Meghan Dowd,33,B,Jr.,"Shrewsbury, Mass.",Shrewsbury,,Jr,False,https://stonehillskyhawks.com/sports/womens-soccer/roster/2026,classic
 D199,2026,Allyson Cullingford,37,M/F,Fr.,"Seaford, N.Y.",Seaford,,Fr,False,https://stonehillskyhawks.com/sports/womens-soccer/roster/2026,classic
-D200,2026,Kennady Steinagel,0,Goalkeeper GK,Fr.,"Plymouth, Mich.",Canton,,Fr,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,classic
-D200,2026,Jona Hennings,1,Goalkeeper GK,Sr.,"Brake, Germany",Gymnasium Brake,,Sr,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,classic
-D200,2026,Abigail Roche,2,Defender D,So.,"Montvale, N.J.",Pascack Hills,,So,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,classic
-D200,2026,Hedvig Helling,3,Forward F,Jr.,"Tromsø, Norway",NTG Tromsø,,Jr,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,classic
-D200,2026,Taylor Steinagel,5,Defender D,R-So.,"Plymouth, Mich.",Canton,,So,True,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,classic
-D200,2026,Juni Einarsson,6,Midfielder M,Fr.,"Tingsryd, Sweden",Vaxjo Fria Gymnasium,,Fr,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,classic
-D200,2026,Emily Lemke,7,Forward F,So.,"Nordenham, Germany",Turbine Potsdam,,So,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,classic
-D200,2026,Lisa Muller,8,Defender D,Fr.,"Zihlschlacht, Switzerland",Kantonsschule Romanshorn,,Fr,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,classic
-D200,2026,Maya Corbett,9,Midfielder M,Jr.,"Oakville, Ontario, Canada",École Secondaire Catholic Sainte-Trinité,,Jr,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,classic
-D200,2026,Annalisa Colangelo,10,Midfielder M,Fr.,"Richmond Hill, Ontario",Cardinal Carter Catholic,,Fr,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,classic
-D200,2026,Eela Oljemark,12,Forward F,Fr.,"Espoo, Finland",Haukilahden Lukio,,Fr,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,classic
-D200,2026,Sophia Racioppi,13,Defender D,Sr.,"Holmdel, N.J.",Red Bank Catholic,,Sr,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,classic
-D200,2026,Emanuelly Ferreira,14,Defender D,Sr.,"Lowell, Mass.",Innovation Academy,,Sr,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,classic
-D200,2026,Jamie Keens,15,Midfielder M,Jr.,"Rochester, N.Y.",Spencerport,,Jr,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,classic
-D200,2026,Mia Grove,17,Forward F,So.,"Millburn, N.J.",Millburn,,So,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,classic
-D200,2026,Camryn Goodman,18,Defender D,Fr.,"Holbrook, N.Y.",Sachem East,,Fr,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,classic
-D200,2026,Ashley Bell,19,Forward F,Sr.,"Babylon, N.Y.",Babylon,,Sr,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,classic
-D200,2026,Allison George,20,Midfielder M,So.,"Knoxville, Md.",Brunswick,,So,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,classic
-D200,2026,Samantha Guckian,21,Defender D,So.,"Poughquag, N.Y.",Arlington,,So,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,classic
-D200,2026,Eva Sprewell,23,Defender D,Jr.,"Voorhees, N.J.",Eastern Regional,,Jr,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,classic
-D200,2026,Marissa Read,24,Goalkeeper GK,R-Jr.,"Louisville, Ky.",Kentucky Country Day,,Jr,True,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,classic
-D200,2026,Natalie Bala,25,Forward F,Sr.,"Staten Island, N.Y.",Saint Joseph Hill Academy,,Sr,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,classic
-D200,2026,Leah Rifas,26,Forward F,Jr.,"Ardsley, N.Y.",Ardsley,,Jr,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,classic
-D200,2026,Olivia Mazziotti,29,Defender/Forward D/F,So.,"Lindenhurst, N.Y.",Lindenhurst,,So,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,classic
-D200,2026,Nya Riggs,30,Defender/Forward D/F,Fr.,"Abington, Pa.",Abington,,Fr,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,classic
-D200,2026,Addison Brys,31,Midfielder/Forward M/F,Fr.,"Niskayuna, N.Y.",Niskayuna,,Fr,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,classic
+D200,2026,Kennady Steinagel,0,GK,Fr.,"Plymouth, Mich.",Canton,,Fr,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,nextgen
+D200,2026,Jona Hennings,1,GK,Sr.,"Brake, Germany",Gymnasium Brake,,Sr,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,nextgen
+D200,2026,Abigail Roche,2,D,So.,"Montvale, N.J.",Pascack Hills,,So,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,nextgen
+D200,2026,Hedvig Helling,3,F,Jr.,"Tromsø, Norway",NTG Tromsø,,Jr,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,nextgen
+D200,2026,Taylor Steinagel,5,D,R-So.,"Plymouth, Mich.",Canton,,So,True,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,nextgen
+D200,2026,Juni Einarsson,6,M,Fr.,"Tingsryd, Sweden",Vaxjo Fria Gymnasium,,Fr,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,nextgen
+D200,2026,Emily Lemke,7,F,So.,"Nordenham, Germany",Turbine Potsdam,,So,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,nextgen
+D200,2026,Lisa Muller,8,D,Fr.,"Zihlschlacht, Switzerland",Kantonsschule Romanshorn,,Fr,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,nextgen
+D200,2026,Maya Corbett,9,M,Jr.,"Oakville, Ontario, Canada",École Secondaire Catholic Sainte-Trinité,,Jr,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,nextgen
+D200,2026,Annalisa Colangelo,10,M,Fr.,"Richmond Hill, Ontario",Cardinal Carter Catholic,,Fr,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,nextgen
+D200,2026,Eela Oljemark,12,F,Fr.,"Espoo, Finland",Haukilahden Lukio,,Fr,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,nextgen
+D200,2026,Sophia Racioppi,13,D,Sr.,"Holmdel, N.J.",Red Bank Catholic,,Sr,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,nextgen
+D200,2026,Emanuelly Ferreira,14,D,Sr.,"Lowell, Mass.",Innovation Academy,,Sr,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,nextgen
+D200,2026,Jamie Keens,15,M,Jr.,"Rochester, N.Y.",Spencerport,,Jr,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,nextgen
+D200,2026,Mia Grove,17,F,So.,"Millburn, N.J.",Millburn,,So,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,nextgen
+D200,2026,Camryn Goodman,18,D,Fr.,"Holbrook, N.Y.",Sachem East,,Fr,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,nextgen
+D200,2026,Ashley Bell,19,F,Sr.,"Babylon, N.Y.",Babylon,,Sr,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,nextgen
+D200,2026,Allison George,20,M,So.,"Knoxville, Md.",Brunswick,,So,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,nextgen
+D200,2026,Samantha Guckian,21,D,So.,"Poughquag, N.Y.",Arlington,,So,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,nextgen
+D200,2026,Eva Sprewell,23,D,Jr.,"Voorhees, N.J.",Eastern Regional,,Jr,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,nextgen
+D200,2026,Marissa Read,24,GK,R-Jr.,"Louisville, Ky.",Kentucky Country Day,,Jr,True,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,nextgen
+D200,2026,Natalie Bala,25,F,Sr.,"Staten Island, N.Y.",Saint Joseph Hill Academy,,Sr,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,nextgen
+D200,2026,Leah Rifas,26,F,Jr.,"Ardsley, N.Y.",Ardsley,,Jr,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,nextgen
+D200,2026,Olivia Mazziotti,29,D/F,So.,"Lindenhurst, N.Y.",Lindenhurst,,So,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,nextgen
+D200,2026,Nya Riggs,30,D/F,Fr.,"Abington, Pa.",Abington,,Fr,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,nextgen
+D200,2026,Addison Brys,31,M/F,Fr.,"Niskayuna, N.Y.",Niskayuna,,Fr,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,nextgen
+D200,2026,Tobias Bischof,,,,,,,,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,nextgen
+D200,2026,Karim Diallo,,,,,,,,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,nextgen
+D200,2026,Sydney Blomquist,,,,,,,,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,nextgen
+D200,2026,Curtis Copenhaver,,,,,,,,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,nextgen
+D200,2026,Kate Velys,,,,,,,,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,nextgen
+D200,2026,Liz Alaimo,,,,,,,,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,nextgen
+D200,2026,Sterling Escoto,,,,,,,,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,nextgen
+D200,2026,John Carpenter,,,,,,,,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,nextgen
+D200,2026,Victoria Sorace,,,,,,,,False,https://stonybrookathletics.com/sports/womens-soccer/roster/2026,nextgen
 D201,2026,Maya Naimoli,0,G,Jr.,"Wayne, Pa.",Episcopal Academy,,Jr,False,https://cuse.com/sports/womens-soccer/roster/2026,nextgen
 D201,2026,Maggie Manning,1,GK,So.,"Prosper, Texas",Prosper,,So,False,https://cuse.com/sports/womens-soccer/roster/2026,nextgen
 D201,2026,Julia Arbelaez,2,M,So.,"Yorktown Heights, N.Y.",Somers,,So,False,https://cuse.com/sports/womens-soccer/roster/2026,nextgen
