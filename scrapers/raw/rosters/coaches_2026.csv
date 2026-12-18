@@ -596,6 +596,7 @@ D102,2026,Courtney Tole,Associate Head Coach,https://goexplorers.com/sports/wome
 D102,2026,Matt Brooks,Assistant Coach,https://goexplorers.com/sports/womens-soccer/roster/2026
 D103,2026,Mick Statham,Head Coach,https://goleopards.com/sports/womens-soccer/roster/2026
 D103,2026,Brian Herr,Assistant Coach,https://goleopards.com/sports/womens-soccer/roster/2026
+D104,2026,Ken Kabiru,Head Coach,https://lamarcardinals.com/sports/womens-soccer/roster/2026
 D104,2026,Colton Bryant,Assistant Coach/Recruiting Coordinator,https://lamarcardinals.com/sports/womens-soccer/roster/2026
 D104,2026,Justin Besley,Assistant Coach,https://lamarcardinals.com/sports/womens-soccer/roster/2026
 D104,2026,Kyle Jobe,Assistant Coach,https://lamarcardinals.com/sports/womens-soccer/roster/2026
@@ -721,7 +722,6 @@ D127,2026,Jessica Carr,Athletic Trainer,https://msuspartans.com/sports/womens-so
 D127,2026,Emily Woods,Director of Soccer Operations,https://msuspartans.com/sports/womens-soccer/roster/2026
 D127,2026,Dr. Bill Burghardt,Director of Sports Science,https://msuspartans.com/sports/womens-soccer/roster/2026
 D127,2026,Martin Del Real Navarro,Assistant Olympic Sports Dietitian,https://msuspartans.com/sports/womens-soccer/roster/2026
-D127,2026,Jeremy Flynn,Academic Coordinator,https://msuspartans.com/sports/womens-soccer/roster/2026
 D127,2026,Jamie Baldwin,"Director, Communications",https://msuspartans.com/sports/womens-soccer/roster/2026
 D128,2026,Aston Rhoden,Head Soccer Coach,https://goblueraiders.com/sports/womens-soccer/roster/2026
 D128,2026,Hannah Hoefs,Associate Head Coach,https://goblueraiders.com/sports/womens-soccer/roster/2026
@@ -1090,6 +1090,9 @@ D203,2026,Ludvig Wille,Graduate Assistant Goalkeepers Coach,https://owlsports.co
 D203,2026,Reid Vanderlinden,Academic Advisor,https://owlsports.com/sports/womens-soccer/roster/2026
 D203,2026,"Alex Boron-Magulick, MS, LAT, ATC","Assistant Athletic Trainer (WSOC, MTEN)",https://owlsports.com/sports/womens-soccer/roster/2026
 D203,2026,Prince Moody,"Senior Associate Athletics Director for Impact and Sports (MTen, WTen, MSoc, WSoc)",https://owlsports.com/sports/womens-soccer/roster/2026
+D204,2026,Corey Boyd,Head Coach,https://www.ttusports.com/sports/womens-soccer/roster/2026
+D204,2026,Jack Rushworth,Assistant Coach,https://www.ttusports.com/sports/womens-soccer/roster/2026
+D204,2026,Miguel Galindo,Assistant Coach,https://www.ttusports.com/sports/womens-soccer/roster/2026
 D206,2026,Daniel Clitnovici,Head Women's Soccer Coach,https://goislanders.com/sports/womens-soccer/roster/2026
 D206,2026,Chloe Roberts,Associate Head Coach/Recruiting Coordinator,https://goislanders.com/sports/womens-soccer/roster/2026
 D206,2026,Kyle Clark,Assistant Coach/Player Development,https://goislanders.com/sports/womens-soccer/roster/2026
@@ -1116,11 +1119,11 @@ D210,2026,Brock Duckworth,Assistant Coach/Goalkeeper Coach,https://texastech.com
 D210,2026,Sophia Scholz,Director of Soccer Operations,https://texastech.com/sports/womens-soccer/roster/2026
 D210,2026,Katie Munger,"Associate Director of Strength & Conditioning, Olympic Sports",https://texastech.com/sports/womens-soccer/roster/2026
 D210,2026,Kaitlin Harvey,Athletic Trainer (Women's Soccer),https://texastech.com/sports/womens-soccer/roster/2026
-D211,2026,Ciaran Traquair,Head Coach,https://citadelsports.com/sports/womens-soccer/roster/2026?view=2
-D211,2026,Adam Kirkwood,Assistant Coach,https://citadelsports.com/sports/womens-soccer/roster/2026?view=2
-D211,2026,Harry Baker,Assistant Coach,https://citadelsports.com/sports/womens-soccer/roster/2026?view=2
-D211,2026,Erika Foster,Athletic Trainer,https://citadelsports.com/sports/womens-soccer/roster/2026?view=2
-D211,2026,Matt Shimko,"Assistant Director of Athletic Communications (MBB, WSOC, MTEN, T&F, FB Secondary)",https://citadelsports.com/sports/womens-soccer/roster/2026?view=2
+D211,2026,Ciaran Traquair,Head Coach,https://citadelsports.com/sports/womens-soccer/roster/2026
+D211,2026,Adam Kirkwood,Assistant Coach,https://citadelsports.com/sports/womens-soccer/roster/2026
+D211,2026,Harry Baker,Assistant Coach,https://citadelsports.com/sports/womens-soccer/roster/2026
+D211,2026,Erika Foster,Athletic Trainer,https://citadelsports.com/sports/womens-soccer/roster/2026
+D211,2026,Matt Shimko,"Assistant Director of Athletic Communications (MBB, WSOC, MTEN, T&F, FB Secondary)",https://citadelsports.com/sports/womens-soccer/roster/2026
 D212,2026,Lori Walker-Hock,Head Coach,https://ohiostatebuckeyes.com/sports/womens-soccer/roster/2026
 D212,2026,Brian Jankowski,Associate Head Coach,https://ohiostatebuckeyes.com/sports/womens-soccer/roster/2026
 D212,2026,Gavin MacLeod,Associate Head Coach/Recruiting Coordinator,https://ohiostatebuckeyes.com/sports/womens-soccer/roster/2026
@@ -1223,13 +1226,12 @@ D227,2026,Mark Hiller,Head Coach,https://uabsports.com/sports/womens-soccer/rost
 D227,2026,Lucas Costa,Assistant Coach,https://uabsports.com/sports/womens-soccer/roster/2026
 D227,2026,Adriana Williams,"Assistant Athletic Trainer (WSOC, WT)",https://uabsports.com/sports/womens-soccer/roster/2026
 D227,2026,Kylee Bunton,"Assistant Athletic Performance Coach (WSOC, SB, WTEN)",https://uabsports.com/sports/womens-soccer/roster/2026
-D228,2026,Molly Poletto,Head Coach,https://arizonawildcats.com/sports/womens-soccer/roster/2026?view=2
-D228,2026,Mateo Valenzuela,"Student Manager, Operations",https://arizonawildcats.com/sports/womens-soccer/roster/2026?view=2
-D228,2026,Steve Voltz,Assistant Coach,https://arizonawildcats.com/sports/womens-soccer/roster/2026?view=2
-D228,2026,Nat Gonzalez,Assistant Coach,https://arizonawildcats.com/sports/womens-soccer/roster/2026?view=2
-D228,2026,Nils Roth,Assistant/Goalkeeper Coach,https://arizonawildcats.com/sports/womens-soccer/roster/2026?view=2
-D228,2026,Nicholas McIntee,Assistant Coach of Performance Enhancement,https://arizonawildcats.com/sports/womens-soccer/roster/2026?view=2
-D228,2026,Taylor Webb,Junior Athletic Trainer,https://arizonawildcats.com/sports/womens-soccer/roster/2026?view=2
+D228,2026,Molly Poletto,Head Coach,https://arizonawildcats.com/sports/womens-soccer/roster/2026
+D228,2026,Mateo Valenzuela,"Student Manager, Operations",https://arizonawildcats.com/sports/womens-soccer/roster/2026
+D228,2026,Mike Lyons,"Assistant Coach, Women's Soccer",https://arizonawildcats.com/sports/womens-soccer/roster/2026
+D228,2026,Marty Baker,"Assistant Coach, Women's Soccer",https://arizonawildcats.com/sports/womens-soccer/roster/2026
+D228,2026,Nicholas McIntee,Assistant Coach of Performance Enhancement,https://arizonawildcats.com/sports/womens-soccer/roster/2026
+D228,2026,Taylor Webb,Junior Athletic Trainer,https://arizonawildcats.com/sports/womens-soccer/roster/2026
 D231,2026,Fred Locario,Head Soccer Coach,https://uapblionsroar.com/sports/womens-soccer/roster/2026
 D232,2026,Neil McGuire,Head Coach,https://calbears.com/sports/womens-soccer/roster/2026
 D232,2026,Cori Callahan,Associate Head Coach,https://calbears.com/sports/womens-soccer/roster/2026
@@ -1716,6 +1718,7 @@ D316,2026,Carrie Schonter-Cherry,Associate Athletic Director of Olympic Sports O
 D316,2026,Mariah Copeland,SAAS Athletic Coordinator,https://utrockets.com/sports/womens-soccer/roster/2026
 D317,2026,Jim Thomas,Head Coach,https://utahutes.com/sports/womens-soccer/roster/2026
 D317,2026,Emma Greenwood,Women's Soccer Assistant Coach,https://utahutes.com/sports/womens-soccer/roster/2026
+D317,2026,Ashley Holland,Women's Soccer Assistant Coach,https://utahutes.com/sports/womens-soccer/roster/2026
 D317,2026,Joe Jackson,Women's Soccer Director of Operations,https://utahutes.com/sports/womens-soccer/roster/2026
 D317,2026,Madison Berumen,"Assistant Sports Performance Coach, Olympic Sports",https://utahutes.com/sports/womens-soccer/roster/2026
 D317,2026,Tom Iriye,Associate Athletics Trainer,https://utahutes.com/sports/womens-soccer/roster/2026
